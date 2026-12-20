@@ -34,6 +34,10 @@ class IActivityRepository(ABC):
         """Зафиксировать или продлить текущую сессию активности."""
 
     @abstractmethod
+    def end_session(self) -> None:
+        """Завершить текущую сессию на последнем записанном снимке."""
+
+    @abstractmethod
     def get_daily_summary(self, target_date: date) -> DailySummary:
         """Получить агрегированную статистику за указанную дату."""
 

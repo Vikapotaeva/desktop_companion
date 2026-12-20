@@ -1,5 +1,5 @@
 from dataclasses import dataclass
-from datetime import date
+from datetime import date, datetime, time, timedelta
 from typing import Dict, List, Optional, Tuple
 
 from psycopg_pool import ConnectionPool
@@ -99,6 +99,11 @@ class PostgresActivityRepository(IActivityRepository):
         else:
             self._start_new_session(snapshot, category, is_idle, current_key)
 
+    def end_session(self) -> None:
+        """Следующий снимок начнёт новую сессию."""
+        self._active_session_id = None
+        self._last_session_key = None
+
     def get_daily_summary(self, target_date: date) -> DailySummary:
         """Получение агрегированной статистики за день для окна графиков."""
         category_totals = self._fetch_category_totals(target_date)
@@ -151,32 +156,45 @@ class PostgresActivityRepository(IActivityRepository):
             conn.commit()
         self._last_session_key = session_key
 
+    @staticmethod
+    def _day_bounds(target_date: date) -> Tuple[datetime, datetime]:
+        """Границы календарного дня в локальном часовом поясе."""
+        start = datetime.combine(target_date, time.min).astimezone()
+        end = datetime.combine(target_date + timedelta(days=1), time.min).astimezone()
+        return start, end
+
     def _fetch_category_totals(self, target_date: date) -> Dict[AppCategory, int]:
+        start, end = self._day_bounds(target_date)
         query = """
-        SELECT category, COALESCE(SUM(duration_sec), 0)
+        SELECT category, FLOOR(SUM(EXTRACT(EPOCH FROM (
+            LEAST(ended_at, %s) - GREATEST(started_at, %s)
+        ))))
         FROM activity_logs
-        WHERE DATE(started_at) = %s AND is_idle = FALSE
+        WHERE started_at < %s AND ended_at > %s AND is_idle = FALSE
         GROUP BY category;
         """
         totals: Dict[AppCategory, int] = {cat: 0 for cat in AppCategory}
         with self._pool.connection() as conn:
             with conn.cursor() as cur:
-                cur.execute(query, (target_date,))
+                cur.execute(query, (end, start, end, start))
                 for category_str, total_sec in cur.fetchall():
                     totals[AppCategory(category_str)] = int(total_sec)
         return totals
 
     def _fetch_top_sources(self, target_date: date) -> List[Tuple[str, int]]:
+        start, end = self._day_bounds(target_date)
         query = """
         SELECT COALESCE(domain, app_name, bundle_id) AS source,
-               COALESCE(SUM(duration_sec), 0) AS total_sec
+               FLOOR(SUM(EXTRACT(EPOCH FROM (
+                   LEAST(ended_at, %s) - GREATEST(started_at, %s)
+               )))) AS total_sec
         FROM activity_logs
-        WHERE DATE(started_at) = %s AND is_idle = FALSE
+        WHERE started_at < %s AND ended_at > %s AND is_idle = FALSE
         GROUP BY source
         ORDER BY total_sec DESC
         LIMIT %s;
         """
         with self._pool.connection() as conn:
             with conn.cursor() as cur:
-                cur.execute(query, (target_date, TOP_APPS_LIMIT))
+                cur.execute(query, (end, start, end, start, TOP_APPS_LIMIT))
                 return [(str(row[0]), int(row[1])) for row in cur.fetchall()]

@@ -28,6 +28,7 @@ class MonitoringFacade:
         self._poll_interval_sec = poll_interval_sec
 
         self._rules: Dict[str, AppCategory] = {}
+        self._tick_lock = threading.Lock()
         self._stop_event = threading.Event()
         self._pause_event = threading.Event()
         self._worker_thread: Optional[threading.Thread] = None
@@ -59,17 +60,24 @@ class MonitoringFacade:
 
     def pause(self) -> None:
         """Поставить трекинг на паузу (например, из меню-бара)."""
-        self._pause_event.set()
+        with self._tick_lock:
+            self._pause_event.set()
+            self._repository.end_session()
 
     def resume(self) -> None:
         """Возобновить трекинг после паузы."""
-        self._pause_event.clear()
+        with self._tick_lock:
+            self._pause_event.clear()
 
     def stop(self) -> None:
         """Корректно остановить фоновый поток и закрыть пул БД."""
         self._stop_event.set()
         if self._worker_thread is not None:
             self._worker_thread.join(timeout=self._poll_interval_sec + 1.0)
+        if self._worker_thread is not None and self._worker_thread.is_alive():
+            logger.warning("Поток мониторинга ещё завершает работу")
+            return
+        self._repository.end_session()
         self._repository.close()
 
     def reload_rules(self) -> None:
@@ -91,18 +99,30 @@ class MonitoringFacade:
 
     def _run_loop(self) -> None:
         while not self._stop_event.is_set():
-            if not self._pause_event.is_set():
-                try:
-                    self.execute_single_tick()
-                except Exception:
-                    logger.exception("Ошибка на тике мониторинга активности")
+            with self._tick_lock:
+                if not self._pause_event.is_set() and not self._stop_event.is_set():
+                    try:
+                        self.execute_single_tick()
+                    except Exception:
+                        logger.exception("Ошибка на тике мониторинга активности")
             # wait() позволяет мгновенно прервать ожидание при вызове stop()
             self._stop_event.wait(timeout=self._poll_interval_sec)
 
     def _classify_snapshot(self, snapshot: ActivitySnapshot) -> AppCategory:
         """Определить категорию: домен сайта имеет приоритет над самим браузером."""
-        if snapshot.domain and snapshot.domain in self._rules:
-            return self._rules[snapshot.domain]
+        if snapshot.domain:
+            domain = snapshot.domain.lower().removeprefix("www.").rstrip(".")
+            domain_rules = {
+                pattern.lower().removeprefix("www.").rstrip("."): category
+                for pattern, category in self._rules.items()
+            }
+            candidate = domain
+            while candidate:
+                if candidate in domain_rules:
+                    return domain_rules[candidate]
+                if "." not in candidate:
+                    break
+                candidate = candidate.split(".", 1)[1]
         if snapshot.bundle_id in self._rules:
             return self._rules[snapshot.bundle_id]
         return AppCategory.NEUTRAL

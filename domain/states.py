@@ -4,9 +4,9 @@ from typing import List
 from domain.interfaces import IMoodObserver
 from domain.models import ActivitySnapshot, AppCategory, CompanionMood
 
-# Константы вместо «магических чисел»
-DISTRACTION_GRACE_PERIOD_SEC = 120  # 2 минуты на быстрый ответ в мессенджере
-IDLE_SLEEP_THRESHOLD_SEC = 300      # 5 минут бездействия до перехода в сон
+
+DISTRACTION_GRACE_PERIOD_SEC = 15  # Демонстрационный порог, секунд
+IDLE_SLEEP_THRESHOLD_SEC = 30  # Бездействие до перехода в сон, секунд
 
 
 class ICompanionState(ABC):
