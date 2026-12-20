@@ -37,13 +37,16 @@ class CompanionContext:
 
     @property
     def current_mood(self) -> CompanionMood:
+        """Вернуть текущее настроение персонажа."""
         return self._state.mood
 
     def attach(self, observer: IMoodObserver) -> None:
+        """Подписать наблюдателя на смену настроения."""
         if observer not in self._observers:
             self._observers.append(observer)
 
     def detach(self, observer: IMoodObserver) -> None:
+        """Удалить подписчика."""
         if observer in self._observers:
             self._observers.remove(observer)
 
@@ -79,6 +82,7 @@ class NeutralState(ICompanionState):
 
     @property
     def mood(self) -> CompanionMood:
+        """Нейтральное настроение."""
         return CompanionMood.NEUTRAL
 
     def handle_activity(
@@ -88,6 +92,7 @@ class NeutralState(ICompanionState):
         category: AppCategory,
         elapsed_sec: float,
     ) -> None:
+        """Обработать активность в нейтральном состоянии."""
         if category == AppCategory.PRODUCTIVE:
             context.transition_to(ProductiveState())
         elif category == AppCategory.DISTRACTING:
@@ -106,6 +111,7 @@ class ProductiveState(ICompanionState):
 
     @property
     def mood(self) -> CompanionMood:
+        """Радостное настроение."""
         return CompanionMood.HAPPY
 
     def handle_activity(
@@ -115,6 +121,7 @@ class ProductiveState(ICompanionState):
         category: AppCategory,
         elapsed_sec: float,
     ) -> None:
+        """Обработать фокус и накопление отвлечений."""
         if category == AppCategory.PRODUCTIVE:
             self._distraction_timer = 0.0
             return
@@ -133,6 +140,7 @@ class DistractedState(ICompanionState):
 
     @property
     def mood(self) -> CompanionMood:
+        """Грустное настроение."""
         return CompanionMood.SAD
 
     def handle_activity(
@@ -142,6 +150,7 @@ class DistractedState(ICompanionState):
         category: AppCategory,
         elapsed_sec: float,
     ) -> None:
+        """Проверить условия выхода из состояния грусти."""
         if category == AppCategory.PRODUCTIVE:
             context.transition_to(ProductiveState())
         elif category == AppCategory.NEUTRAL:
@@ -153,6 +162,7 @@ class SleepingState(ICompanionState):
 
     @property
     def mood(self) -> CompanionMood:
+        """Состояние сна."""
         return CompanionMood.SLEEPING
 
     def handle_activity(
@@ -163,6 +173,7 @@ class SleepingState(ICompanionState):
         elapsed_sec: float,
     ) -> None:
         # Выход из сна при возобновлении активности мыши/клавиатуры
+        """Проверить возобновление активности."""
         if snapshot.idle_seconds < IDLE_SLEEP_THRESHOLD_SEC:
             if category == AppCategory.PRODUCTIVE:
                 context.transition_to(ProductiveState())

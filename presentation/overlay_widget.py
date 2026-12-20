@@ -74,10 +74,12 @@ class CharacterOverlayWidget(QWidget, IMoodObserver, metaclass=_QtABCMeta):
         self._mood_changed_signal.emit(new_mood)
 
     def showEvent(self, event) -> None:  # type: ignore[override]
+        """Настроить окно при первом отображении."""
         super().showEvent(event)
         self._enable_macos_all_spaces()
 
     def mousePressEvent(self, event: QMouseEvent) -> None:
+        """Запомнить начальную позицию указателя."""
         if event.button() == Qt.MouseButton.LeftButton:
             pos = event.globalPosition().toPoint()
             self._press_global_pos = pos
@@ -85,6 +87,7 @@ class CharacterOverlayWidget(QWidget, IMoodObserver, metaclass=_QtABCMeta):
             self._is_dragging = False
 
     def mouseMoveEvent(self, event: QMouseEvent) -> None:
+        """Переместить персонажа при перетаскивании."""
         if self._drag_offset is None or not (event.buttons() & Qt.MouseButton.LeftButton):
             return
 
@@ -99,6 +102,7 @@ class CharacterOverlayWidget(QWidget, IMoodObserver, metaclass=_QtABCMeta):
             self.move(current_pos - self._drag_offset)
 
     def mouseReleaseEvent(self, event: QMouseEvent) -> None:
+        """Завершить перетаскивание или обработать клик."""
         if event.button() == Qt.MouseButton.LeftButton and not self._is_dragging:
             self._trigger_pet_reaction()
 

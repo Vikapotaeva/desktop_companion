@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Python: module presentation.overlay_widget</title>
+</head><body>
+
+<table class="heading">
+<tr class="heading-text decor">
+<td class="title">&nbsp;<br><strong class="title"><a href="presentation.html" class="white">presentation</a>.overlay_widget</strong></td>
+<td class="extra"><a href=".">index</a><br><a href="file:/Users/yarabaevaangelina/project/desktop_companion/presentation/overlay_widget.py">/Users/yarabaevaangelina/project/desktop_companion/presentation/overlay_widget.py</a></td></tr></table>
+    <p></p>
+<p>
+<table class="section">
+<tr class="decor pkg-content-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Modules</strong></td></tr>
+
+<tr><td class="decor pkg-content-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><table><tr><td class="multicolumn"><a href="ctypes.html">ctypes</a><br>
+</td><td class="multicolumn"><a href="logging.html">logging</a><br>
+</td><td class="multicolumn"></td><td class="multicolumn"></td></tr></table></td></tr></table><p>
+<table class="section">
+<tr class="decor index-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Classes</strong></td></tr>
+
+<tr><td class="decor index-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><dl>
+<dt class="heading-text"><a href="PyQt6.QtWidgets.html#QWidget">PyQt6.QtWidgets.QWidget</a>(<a href="PyQt6.QtCore.html#QObject">PyQt6.QtCore.QObject</a>, <a href="PyQt6.QtGui.html#QPaintDevice">PyQt6.QtGui.QPaintDevice</a>)
+</dt><dd>
+<dl>
+<dt class="heading-text"><a href="presentation.overlay_widget.html#CharacterOverlayWidget">CharacterOverlayWidget</a>(<a href="PyQt6.QtWidgets.html#QWidget">PyQt6.QtWidgets.QWidget</a>, <a href="domain.interfaces.html#IMoodObserver">domain.interfaces.IMoodObserver</a>)
+</dt></dl>
+</dd>
+<dt class="heading-text"><a href="domain.interfaces.html#IMoodObserver">domain.interfaces.IMoodObserver</a>(<a href="abc.html#ABC">abc.ABC</a>)
+</dt><dd>
+<dl>
+<dt class="heading-text"><a href="presentation.overlay_widget.html#CharacterOverlayWidget">CharacterOverlayWidget</a>(<a href="PyQt6.QtWidgets.html#QWidget">PyQt6.QtWidgets.QWidget</a>, <a href="domain.interfaces.html#IMoodObserver">domain.interfaces.IMoodObserver</a>)
+</dt></dl>
+</dd>
+</dl>
+ <p>
+<table class="section">
+<tr class="decor title-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><a name="CharacterOverlayWidget">class <strong>CharacterOverlayWidget</strong></a>(<a href="PyQt6.QtWidgets.html#QWidget">PyQt6.QtWidgets.QWidget</a>, <a href="domain.interfaces.html#IMoodObserver">domain.interfaces.IMoodObserver</a>)</td></tr>
+
+<tr><td class="decor title-decor" rowspan=2><span class="code">&nbsp;&nbsp;&nbsp;</span></td>
+<td class="decor title-decor" colspan=2><span class="code"><a href="#CharacterOverlayWidget">CharacterOverlayWidget</a>(assets_dir:&nbsp;pathlib._local.Path)&nbsp;-&amp;gt;&nbsp;None<br>
+&nbsp;<br>
+Прозрачное&nbsp;окно&nbsp;поверх&nbsp;всех&nbsp;окон&nbsp;с&nbsp;PNG-спрайтом&nbsp;и&nbsp;реакцией&nbsp;на&nbsp;клики.<br>&nbsp;</span></td></tr>
+<tr><td>&nbsp;</td>
+<td class="singlecolumn"><dl><dt>Method resolution order:</dt>
+<dd><a href="presentation.overlay_widget.html#CharacterOverlayWidget">CharacterOverlayWidget</a></dd>
+<dd><a href="PyQt6.QtWidgets.html#QWidget">PyQt6.QtWidgets.QWidget</a></dd>
+<dd><a href="PyQt6.QtCore.html#QObject">PyQt6.QtCore.QObject</a></dd>
+<dd><a href="PyQt6.sip.html#wrapper">PyQt6.sip.wrapper</a></dd>
+<dd><a href="PyQt6.QtGui.html#QPaintDevice">PyQt6.QtGui.QPaintDevice</a></dd>
+<dd><a href="PyQt6.sip.html#simplewrapper">PyQt6.sip.simplewrapper</a></dd>
+<dd><a href="domain.interfaces.html#IMoodObserver">domain.interfaces.IMoodObserver</a></dd>
+<dd><a href="abc.html#ABC">abc.ABC</a></dd>
+<dd><a href="builtins.html#object">builtins.object</a></dd>
+</dl>
+<hr>
+Methods defined here:<br>
+<dl><dt><a name="CharacterOverlayWidget-__init__"><strong>__init__</strong></a>(self, assets_dir: pathlib._local.Path) -&gt; None</dt><dd><span class="code">Initialize&nbsp;self.&nbsp;&nbsp;See&nbsp;help(type(self))&nbsp;for&nbsp;accurate&nbsp;signature.</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-mouseDoubleClickEvent"><strong>mouseDoubleClickEvent</strong></a>(self, event: PyQt6.QtGui.QMouseEvent) -&gt; None</dt><dd><span class="code">Двойной&nbsp;клик&nbsp;укладывает&nbsp;енота&nbsp;спать&nbsp;или&nbsp;будит&nbsp;его.</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-mouseMoveEvent"><strong>mouseMoveEvent</strong></a>(self, event: PyQt6.QtGui.QMouseEvent) -&gt; None</dt><dd><span class="code">Переместить&nbsp;персонажа&nbsp;при&nbsp;перетаскивании.</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-mousePressEvent"><strong>mousePressEvent</strong></a>(self, event: PyQt6.QtGui.QMouseEvent) -&gt; None</dt><dd><span class="code">Запомнить&nbsp;начальную&nbsp;позицию&nbsp;указателя.</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-mouseReleaseEvent"><strong>mouseReleaseEvent</strong></a>(self, event: PyQt6.QtGui.QMouseEvent) -&gt; None</dt><dd><span class="code">Завершить&nbsp;перетаскивание&nbsp;или&nbsp;обработать&nbsp;клик.</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-on_mood_changed"><strong>on_mood_changed</strong></a>(self, new_mood: domain.models.CompanionMood) -&gt; None</dt><dd><span class="code">Реализация&nbsp;<a href="domain.interfaces.html#IMoodObserver">IMoodObserver</a>:&nbsp;передает&nbsp;событие&nbsp;от&nbsp;трекера&nbsp;в&nbsp;главный&nbsp;поток.</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-showEvent"><strong>showEvent</strong></a>(self, event) -&gt; None</dt><dd><span class="code">Настроить&nbsp;окно&nbsp;при&nbsp;первом&nbsp;отображении.</span></dd></dl>
+
+<hr>
+Data and other attributes defined here:<br>
+<dl><dt><strong>__abstractmethods__</strong> = frozenset()</dl>
+
+<hr>
+Methods inherited from <a href="PyQt6.QtWidgets.html#QWidget">PyQt6.QtWidgets.QWidget</a>:<br>
+<strong>customContextMenuRequested</strong> = &lt;unbound PYQT_SIGNAL customContextMenuRequested(QPoint)&gt;
+<strong>windowIconChanged</strong> = &lt;unbound PYQT_SIGNAL windowIconChanged(QIcon)&gt;
+<strong>windowIconTextChanged</strong> = &lt;unbound PYQT_SIGNAL windowIconTextChanged(QString)&gt;
+<strong>windowTitleChanged</strong> = &lt;unbound PYQT_SIGNAL windowTitleChanged(QString)&gt;
+<hr>
+Static methods inherited from <a href="PyQt6.QtWidgets.html#QWidget">PyQt6.QtWidgets.QWidget</a>:<br>
+<dl><dt><a name="CharacterOverlayWidget-acceptDrops"><strong>acceptDrops</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-acceptDrops">acceptDrops</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-accessibleDescription"><strong>accessibleDescription</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-accessibleDescription">accessibleDescription</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;str</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-accessibleIdentifier"><strong>accessibleIdentifier</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-accessibleIdentifier">accessibleIdentifier</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;str</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-accessibleName"><strong>accessibleName</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-accessibleName">accessibleName</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;str</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-actionEvent"><strong>actionEvent</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-actionEvent">actionEvent</a>(self,&nbsp;a0:&nbsp;QActionEvent&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-actions"><strong>actions</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-actions">actions</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;list[QAction]</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-activateWindow"><strong>activateWindow</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-activateWindow">activateWindow</a>(self,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-addAction"><strong>addAction</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-addAction">addAction</a>(self,&nbsp;icon:&nbsp;QIcon,&nbsp;text:&nbsp;str&nbsp;|&nbsp;None,&nbsp;/)&nbsp;-&gt;&nbsp;QAction&nbsp;|&nbsp;None<br>
+<a href="#CharacterOverlayWidget-addAction">addAction</a>(self,&nbsp;icon:&nbsp;QIcon,&nbsp;text:&nbsp;str&nbsp;|&nbsp;None,&nbsp;slot:&nbsp;PYQT_SLOT,&nbsp;/,&nbsp;type:&nbsp;Qt.ConnectionType&nbsp;=&nbsp;Qt.AutoConnection)&nbsp;-&gt;&nbsp;QAction&nbsp;|&nbsp;None<br>
+<a href="#CharacterOverlayWidget-addAction">addAction</a>(self,&nbsp;icon:&nbsp;QIcon,&nbsp;text:&nbsp;str&nbsp;|&nbsp;None,&nbsp;shortcut:&nbsp;QKeySequence&nbsp;|&nbsp;QKeySequence.StandardKey&nbsp;|&nbsp;str&nbsp;|&nbsp;None&nbsp;|&nbsp;int,&nbsp;/)&nbsp;-&gt;&nbsp;QAction&nbsp;|&nbsp;None<br>
+<a href="#CharacterOverlayWidget-addAction">addAction</a>(self,&nbsp;icon:&nbsp;QIcon,&nbsp;text:&nbsp;str&nbsp;|&nbsp;None,&nbsp;shortcut:&nbsp;QKeySequence&nbsp;|&nbsp;QKeySequence.StandardKey&nbsp;|&nbsp;str&nbsp;|&nbsp;None&nbsp;|&nbsp;int,&nbsp;slot:&nbsp;PYQT_SLOT,&nbsp;/,&nbsp;type:&nbsp;Qt.ConnectionType&nbsp;=&nbsp;Qt.AutoConnection)&nbsp;-&gt;&nbsp;QAction&nbsp;|&nbsp;None<br>
+<a href="#CharacterOverlayWidget-addAction">addAction</a>(self,&nbsp;text:&nbsp;str&nbsp;|&nbsp;None,&nbsp;/)&nbsp;-&gt;&nbsp;QAction&nbsp;|&nbsp;None<br>
+<a href="#CharacterOverlayWidget-addAction">addAction</a>(self,&nbsp;text:&nbsp;str&nbsp;|&nbsp;None,&nbsp;shortcut:&nbsp;QKeySequence&nbsp;|&nbsp;QKeySequence.StandardKey&nbsp;|&nbsp;str&nbsp;|&nbsp;None&nbsp;|&nbsp;int,&nbsp;/)&nbsp;-&gt;&nbsp;QAction&nbsp;|&nbsp;None<br>
+<a href="#CharacterOverlayWidget-addAction">addAction</a>(self,&nbsp;text:&nbsp;str&nbsp;|&nbsp;None,&nbsp;slot:&nbsp;PYQT_SLOT,&nbsp;/,&nbsp;type:&nbsp;Qt.ConnectionType&nbsp;=&nbsp;Qt.AutoConnection)&nbsp;-&gt;&nbsp;QAction&nbsp;|&nbsp;None<br>
+<a href="#CharacterOverlayWidget-addAction">addAction</a>(self,&nbsp;text:&nbsp;str&nbsp;|&nbsp;None,&nbsp;shortcut:&nbsp;QKeySequence&nbsp;|&nbsp;QKeySequence.StandardKey&nbsp;|&nbsp;str&nbsp;|&nbsp;None&nbsp;|&nbsp;int,&nbsp;slot:&nbsp;PYQT_SLOT,&nbsp;/,&nbsp;type:&nbsp;Qt.ConnectionType&nbsp;=&nbsp;Qt.AutoConnection)&nbsp;-&gt;&nbsp;QAction&nbsp;|&nbsp;None<br>
+<a href="#CharacterOverlayWidget-addAction">addAction</a>(self,&nbsp;action:&nbsp;QAction&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-addActions"><strong>addActions</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-addActions">addActions</a>(self,&nbsp;actions:&nbsp;Iterable[QAction],&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-adjustSize"><strong>adjustSize</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-adjustSize">adjustSize</a>(self,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-autoFillBackground"><strong>autoFillBackground</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-autoFillBackground">autoFillBackground</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-backgroundRole"><strong>backgroundRole</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-backgroundRole">backgroundRole</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QPalette.ColorRole</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-baseSize"><strong>baseSize</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-baseSize">baseSize</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QSize</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-changeEvent"><strong>changeEvent</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-changeEvent">changeEvent</a>(self,&nbsp;a0:&nbsp;QEvent&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-childAt"><strong>childAt</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-childAt">childAt</a>(self,&nbsp;p:&nbsp;QPoint,&nbsp;/)&nbsp;-&gt;&nbsp;Self<br>
+<a href="#CharacterOverlayWidget-childAt">childAt</a>(self,&nbsp;p:&nbsp;QPointF,&nbsp;/)&nbsp;-&gt;&nbsp;Self<br>
+<a href="#CharacterOverlayWidget-childAt">childAt</a>(self,&nbsp;ax:&nbsp;int,&nbsp;ay:&nbsp;int,&nbsp;/)&nbsp;-&gt;&nbsp;Self</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-childrenRect"><strong>childrenRect</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-childrenRect">childrenRect</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QRect</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-childrenRegion"><strong>childrenRegion</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-childrenRegion">childrenRegion</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QRegion</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-clearFocus"><strong>clearFocus</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-clearFocus">clearFocus</a>(self,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-clearMask"><strong>clearMask</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-clearMask">clearMask</a>(self,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-close"><strong>close</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-close">close</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-closeEvent"><strong>closeEvent</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-closeEvent">closeEvent</a>(self,&nbsp;a0:&nbsp;QCloseEvent&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-contentsMargins"><strong>contentsMargins</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-contentsMargins">contentsMargins</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QMargins</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-contentsRect"><strong>contentsRect</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-contentsRect">contentsRect</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QRect</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-contextMenuEvent"><strong>contextMenuEvent</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-contextMenuEvent">contextMenuEvent</a>(self,&nbsp;a0:&nbsp;QContextMenuEvent&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-contextMenuPolicy"><strong>contextMenuPolicy</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-contextMenuPolicy">contextMenuPolicy</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;Qt.ContextMenuPolicy</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-create"><strong>create</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-create">create</a>(self,&nbsp;/,&nbsp;window:&nbsp;PyQt6.sip.voidptr&nbsp;=&nbsp;None,&nbsp;initializeWindow:&nbsp;bool&nbsp;=&nbsp;True,&nbsp;destroyOldWindow:&nbsp;bool&nbsp;=&nbsp;True)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-createWindowContainer"><strong>createWindowContainer</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-createWindowContainer">createWindowContainer</a>(window:&nbsp;QWindow&nbsp;|&nbsp;None,&nbsp;/,&nbsp;parent:&nbsp;Self&nbsp;=&nbsp;None,&nbsp;flags:&nbsp;Qt.WindowType&nbsp;=&nbsp;Qt.WindowFlags())&nbsp;-&gt;&nbsp;<a href="PyQt6.QtWidgets.html#QWidget">QWidget</a></span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-cursor"><strong>cursor</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-cursor">cursor</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QCursor</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-destroy"><strong>destroy</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-destroy">destroy</a>(self,&nbsp;/,&nbsp;destroyWindow:&nbsp;bool&nbsp;=&nbsp;True,&nbsp;destroySubWindows:&nbsp;bool&nbsp;=&nbsp;True)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-devType"><strong>devType</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-devType">devType</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;int</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-dragEnterEvent"><strong>dragEnterEvent</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-dragEnterEvent">dragEnterEvent</a>(self,&nbsp;a0:&nbsp;QDragEnterEvent&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-dragLeaveEvent"><strong>dragLeaveEvent</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-dragLeaveEvent">dragLeaveEvent</a>(self,&nbsp;a0:&nbsp;QDragLeaveEvent&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-dragMoveEvent"><strong>dragMoveEvent</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-dragMoveEvent">dragMoveEvent</a>(self,&nbsp;a0:&nbsp;QDragMoveEvent&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-dropEvent"><strong>dropEvent</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-dropEvent">dropEvent</a>(self,&nbsp;a0:&nbsp;QDropEvent&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-effectiveWinId"><strong>effectiveWinId</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-effectiveWinId">effectiveWinId</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;PyQt6.sip.voidptr</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-ensurePolished"><strong>ensurePolished</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-ensurePolished">ensurePolished</a>(self,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-enterEvent"><strong>enterEvent</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-enterEvent">enterEvent</a>(self,&nbsp;event:&nbsp;QEnterEvent&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-event"><strong>event</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-event">event</a>(self,&nbsp;a0:&nbsp;QEvent&nbsp;|&nbsp;None,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-find"><strong>find</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-find">find</a>(a0:&nbsp;PyQt6.sip.voidptr,&nbsp;/)&nbsp;-&gt;&nbsp;Self</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-focusInEvent"><strong>focusInEvent</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-focusInEvent">focusInEvent</a>(self,&nbsp;a0:&nbsp;QFocusEvent&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-focusNextChild"><strong>focusNextChild</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-focusNextChild">focusNextChild</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-focusNextPrevChild"><strong>focusNextPrevChild</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-focusNextPrevChild">focusNextPrevChild</a>(self,&nbsp;next:&nbsp;bool,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-focusOutEvent"><strong>focusOutEvent</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-focusOutEvent">focusOutEvent</a>(self,&nbsp;a0:&nbsp;QFocusEvent&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-focusPolicy"><strong>focusPolicy</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-focusPolicy">focusPolicy</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;Qt.FocusPolicy</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-focusPreviousChild"><strong>focusPreviousChild</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-focusPreviousChild">focusPreviousChild</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-focusProxy"><strong>focusProxy</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-focusProxy">focusProxy</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;Self</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-focusWidget"><strong>focusWidget</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-focusWidget">focusWidget</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;Self</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-font"><strong>font</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-font">font</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QFont</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-fontInfo"><strong>fontInfo</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-fontInfo">fontInfo</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QFontInfo</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-fontMetrics"><strong>fontMetrics</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-fontMetrics">fontMetrics</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QFontMetrics</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-foregroundRole"><strong>foregroundRole</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-foregroundRole">foregroundRole</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QPalette.ColorRole</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-frameGeometry"><strong>frameGeometry</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-frameGeometry">frameGeometry</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QRect</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-frameSize"><strong>frameSize</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-frameSize">frameSize</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QSize</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-geometry"><strong>geometry</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-geometry">geometry</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QRect</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-grab"><strong>grab</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-grab">grab</a>(self,&nbsp;/,&nbsp;rectangle:&nbsp;QRect&nbsp;=&nbsp;QRect(QPoint(0,&nbsp;0),&nbsp;QSize(-1,&nbsp;-1)))&nbsp;-&gt;&nbsp;QPixmap</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-grabGesture"><strong>grabGesture</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-grabGesture">grabGesture</a>(self,&nbsp;type:&nbsp;Qt.GestureType,&nbsp;/,&nbsp;flags:&nbsp;Qt.GestureFlag&nbsp;=&nbsp;Qt.GestureFlags())</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-grabKeyboard"><strong>grabKeyboard</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-grabKeyboard">grabKeyboard</a>(self,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-grabMouse"><strong>grabMouse</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-grabMouse">grabMouse</a>(self,&nbsp;/)<br>
+<a href="#CharacterOverlayWidget-grabMouse">grabMouse</a>(self,&nbsp;a0:&nbsp;QCursor&nbsp;|&nbsp;Qt.CursorShape,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-grabShortcut"><strong>grabShortcut</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-grabShortcut">grabShortcut</a>(self,&nbsp;key:&nbsp;QKeySequence&nbsp;|&nbsp;QKeySequence.StandardKey&nbsp;|&nbsp;str&nbsp;|&nbsp;None&nbsp;|&nbsp;int,&nbsp;/,&nbsp;context:&nbsp;Qt.ShortcutContext&nbsp;=&nbsp;Qt.WindowShortcut)&nbsp;-&gt;&nbsp;int</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-graphicsEffect"><strong>graphicsEffect</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-graphicsEffect">graphicsEffect</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QGraphicsEffect&nbsp;|&nbsp;None</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-graphicsProxyWidget"><strong>graphicsProxyWidget</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-graphicsProxyWidget">graphicsProxyWidget</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QGraphicsProxyWidget&nbsp;|&nbsp;None</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-hasFocus"><strong>hasFocus</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-hasFocus">hasFocus</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-hasHeightForWidth"><strong>hasHeightForWidth</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-hasHeightForWidth">hasHeightForWidth</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-hasMouseTracking"><strong>hasMouseTracking</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-hasMouseTracking">hasMouseTracking</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-hasTabletTracking"><strong>hasTabletTracking</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-hasTabletTracking">hasTabletTracking</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-height"><strong>height</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-height">height</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;int</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-heightForWidth"><strong>heightForWidth</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-heightForWidth">heightForWidth</a>(self,&nbsp;a0:&nbsp;int,&nbsp;/)&nbsp;-&gt;&nbsp;int</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-hide"><strong>hide</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-hide">hide</a>(self,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-hideEvent"><strong>hideEvent</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-hideEvent">hideEvent</a>(self,&nbsp;a0:&nbsp;QHideEvent&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-initPainter"><strong>initPainter</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-initPainter">initPainter</a>(self,&nbsp;painter:&nbsp;QPainter&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-inputMethodEvent"><strong>inputMethodEvent</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-inputMethodEvent">inputMethodEvent</a>(self,&nbsp;a0:&nbsp;QInputMethodEvent&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-inputMethodHints"><strong>inputMethodHints</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-inputMethodHints">inputMethodHints</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;Qt.InputMethodHint</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-inputMethodQuery"><strong>inputMethodQuery</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-inputMethodQuery">inputMethodQuery</a>(self,&nbsp;a0:&nbsp;Qt.InputMethodQuery,&nbsp;/)&nbsp;-&gt;&nbsp;Any</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-insertAction"><strong>insertAction</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-insertAction">insertAction</a>(self,&nbsp;before:&nbsp;QAction&nbsp;|&nbsp;None,&nbsp;action:&nbsp;QAction&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-insertActions"><strong>insertActions</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-insertActions">insertActions</a>(self,&nbsp;before:&nbsp;QAction&nbsp;|&nbsp;None,&nbsp;actions:&nbsp;Iterable[QAction],&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-isActiveWindow"><strong>isActiveWindow</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-isActiveWindow">isActiveWindow</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-isAncestorOf"><strong>isAncestorOf</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-isAncestorOf">isAncestorOf</a>(self,&nbsp;child:&nbsp;Self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-isEnabled"><strong>isEnabled</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-isEnabled">isEnabled</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-isEnabledTo"><strong>isEnabledTo</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-isEnabledTo">isEnabledTo</a>(self,&nbsp;a0:&nbsp;Self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-isFullScreen"><strong>isFullScreen</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-isFullScreen">isFullScreen</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-isHidden"><strong>isHidden</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-isHidden">isHidden</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-isLeftToRight"><strong>isLeftToRight</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-isLeftToRight">isLeftToRight</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-isMaximized"><strong>isMaximized</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-isMaximized">isMaximized</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-isMinimized"><strong>isMinimized</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-isMinimized">isMinimized</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-isModal"><strong>isModal</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-isModal">isModal</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-isRightToLeft"><strong>isRightToLeft</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-isRightToLeft">isRightToLeft</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-isVisible"><strong>isVisible</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-isVisible">isVisible</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-isVisibleTo"><strong>isVisibleTo</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-isVisibleTo">isVisibleTo</a>(self,&nbsp;a0:&nbsp;Self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-isWindow"><strong>isWindow</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-isWindow">isWindow</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-isWindowModified"><strong>isWindowModified</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-isWindowModified">isWindowModified</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-keyPressEvent"><strong>keyPressEvent</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-keyPressEvent">keyPressEvent</a>(self,&nbsp;a0:&nbsp;QKeyEvent&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-keyReleaseEvent"><strong>keyReleaseEvent</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-keyReleaseEvent">keyReleaseEvent</a>(self,&nbsp;a0:&nbsp;QKeyEvent&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-keyboardGrabber"><strong>keyboardGrabber</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-keyboardGrabber">keyboardGrabber</a>()&nbsp;-&gt;&nbsp;Self</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-layout"><strong>layout</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-layout">layout</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QLayout&nbsp;|&nbsp;None</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-layoutDirection"><strong>layoutDirection</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-layoutDirection">layoutDirection</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;Qt.LayoutDirection</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-leaveEvent"><strong>leaveEvent</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-leaveEvent">leaveEvent</a>(self,&nbsp;a0:&nbsp;QEvent&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-locale"><strong>locale</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-locale">locale</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QLocale</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-lower"><strong>lower</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-lower">lower</a>(self,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-mapFrom"><strong>mapFrom</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-mapFrom">mapFrom</a>(self,&nbsp;a0:&nbsp;Self,&nbsp;a1:&nbsp;QPoint,&nbsp;/)&nbsp;-&gt;&nbsp;QPoint<br>
+<a href="#CharacterOverlayWidget-mapFrom">mapFrom</a>(self,&nbsp;a0:&nbsp;Self,&nbsp;a1:&nbsp;QPointF,&nbsp;/)&nbsp;-&gt;&nbsp;QPointF</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-mapFromGlobal"><strong>mapFromGlobal</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-mapFromGlobal">mapFromGlobal</a>(self,&nbsp;a0:&nbsp;QPoint,&nbsp;/)&nbsp;-&gt;&nbsp;QPoint<br>
+<a href="#CharacterOverlayWidget-mapFromGlobal">mapFromGlobal</a>(self,&nbsp;a0:&nbsp;QPointF,&nbsp;/)&nbsp;-&gt;&nbsp;QPointF</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-mapFromParent"><strong>mapFromParent</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-mapFromParent">mapFromParent</a>(self,&nbsp;a0:&nbsp;QPoint,&nbsp;/)&nbsp;-&gt;&nbsp;QPoint<br>
+<a href="#CharacterOverlayWidget-mapFromParent">mapFromParent</a>(self,&nbsp;a0:&nbsp;QPointF,&nbsp;/)&nbsp;-&gt;&nbsp;QPointF</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-mapTo"><strong>mapTo</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-mapTo">mapTo</a>(self,&nbsp;a0:&nbsp;Self,&nbsp;a1:&nbsp;QPoint,&nbsp;/)&nbsp;-&gt;&nbsp;QPoint<br>
+<a href="#CharacterOverlayWidget-mapTo">mapTo</a>(self,&nbsp;a0:&nbsp;Self,&nbsp;a1:&nbsp;QPointF,&nbsp;/)&nbsp;-&gt;&nbsp;QPointF</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-mapToGlobal"><strong>mapToGlobal</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-mapToGlobal">mapToGlobal</a>(self,&nbsp;a0:&nbsp;QPoint,&nbsp;/)&nbsp;-&gt;&nbsp;QPoint<br>
+<a href="#CharacterOverlayWidget-mapToGlobal">mapToGlobal</a>(self,&nbsp;a0:&nbsp;QPointF,&nbsp;/)&nbsp;-&gt;&nbsp;QPointF</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-mapToParent"><strong>mapToParent</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-mapToParent">mapToParent</a>(self,&nbsp;a0:&nbsp;QPoint,&nbsp;/)&nbsp;-&gt;&nbsp;QPoint<br>
+<a href="#CharacterOverlayWidget-mapToParent">mapToParent</a>(self,&nbsp;a0:&nbsp;QPointF,&nbsp;/)&nbsp;-&gt;&nbsp;QPointF</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-mask"><strong>mask</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-mask">mask</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QRegion</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-maximumHeight"><strong>maximumHeight</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-maximumHeight">maximumHeight</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;int</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-maximumSize"><strong>maximumSize</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-maximumSize">maximumSize</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QSize</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-maximumWidth"><strong>maximumWidth</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-maximumWidth">maximumWidth</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;int</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-metric"><strong>metric</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-metric">metric</a>(self,&nbsp;a0:&nbsp;QPaintDevice.PaintDeviceMetric,&nbsp;/)&nbsp;-&gt;&nbsp;int</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-minimumHeight"><strong>minimumHeight</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-minimumHeight">minimumHeight</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;int</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-minimumSize"><strong>minimumSize</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-minimumSize">minimumSize</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QSize</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-minimumSizeHint"><strong>minimumSizeHint</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-minimumSizeHint">minimumSizeHint</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QSize</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-minimumWidth"><strong>minimumWidth</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-minimumWidth">minimumWidth</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;int</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-mouseGrabber"><strong>mouseGrabber</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-mouseGrabber">mouseGrabber</a>()&nbsp;-&gt;&nbsp;Self</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-move"><strong>move</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-move">move</a>(self,&nbsp;a0:&nbsp;QPoint,&nbsp;/)<br>
+<a href="#CharacterOverlayWidget-move">move</a>(self,&nbsp;ax:&nbsp;int,&nbsp;ay:&nbsp;int,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-moveEvent"><strong>moveEvent</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-moveEvent">moveEvent</a>(self,&nbsp;a0:&nbsp;QMoveEvent&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-nativeEvent"><strong>nativeEvent</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-nativeEvent">nativeEvent</a>(self,&nbsp;eventType:&nbsp;QByteArray&nbsp;|&nbsp;bytes&nbsp;|&nbsp;bytearray&nbsp;|&nbsp;memoryview,&nbsp;message:&nbsp;PyQt6.sip.voidptr&nbsp;|&nbsp;None,&nbsp;/)&nbsp;-&gt;&nbsp;(bool,&nbsp;PyQt6.sip.voidptr)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-nativeParentWidget"><strong>nativeParentWidget</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-nativeParentWidget">nativeParentWidget</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;Self</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-nextInFocusChain"><strong>nextInFocusChain</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-nextInFocusChain">nextInFocusChain</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;Self</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-normalGeometry"><strong>normalGeometry</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-normalGeometry">normalGeometry</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QRect</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-overrideWindowFlags"><strong>overrideWindowFlags</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-overrideWindowFlags">overrideWindowFlags</a>(self,&nbsp;type:&nbsp;Qt.WindowType,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-overrideWindowState"><strong>overrideWindowState</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-overrideWindowState">overrideWindowState</a>(self,&nbsp;state:&nbsp;Qt.WindowState,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-paintEngine"><strong>paintEngine</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-paintEngine">paintEngine</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QPaintEngine&nbsp;|&nbsp;None</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-paintEvent"><strong>paintEvent</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-paintEvent">paintEvent</a>(self,&nbsp;a0:&nbsp;QPaintEvent&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-palette"><strong>palette</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-palette">palette</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QPalette</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-parentWidget"><strong>parentWidget</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-parentWidget">parentWidget</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;Self</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-pos"><strong>pos</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-pos">pos</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QPoint</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-previousInFocusChain"><strong>previousInFocusChain</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-previousInFocusChain">previousInFocusChain</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;Self</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-raise_"><strong>raise_</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-raise_">raise_</a>(self,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-rect"><strong>rect</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-rect">rect</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QRect</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-releaseKeyboard"><strong>releaseKeyboard</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-releaseKeyboard">releaseKeyboard</a>(self,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-releaseMouse"><strong>releaseMouse</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-releaseMouse">releaseMouse</a>(self,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-releaseShortcut"><strong>releaseShortcut</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-releaseShortcut">releaseShortcut</a>(self,&nbsp;id:&nbsp;int,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-removeAction"><strong>removeAction</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-removeAction">removeAction</a>(self,&nbsp;action:&nbsp;QAction&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-render"><strong>render</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-render">render</a>(self,&nbsp;target:&nbsp;QPaintDevice&nbsp;|&nbsp;None,&nbsp;/,&nbsp;targetOffset:&nbsp;QPoint&nbsp;=&nbsp;QPoint(),&nbsp;sourceRegion:&nbsp;QRegion&nbsp;=&nbsp;QRegion(),&nbsp;flags:&nbsp;<a href="PyQt6.QtWidgets.html#QWidget">QWidget</a>.RenderFlag&nbsp;=&nbsp;<a href="PyQt6.QtWidgets.html#QWidget">QWidget</a>.RenderFlags(<a href="PyQt6.QtWidgets.html#QWidget">QWidget</a>.DrawWindowBackground|<a href="PyQt6.QtWidgets.html#QWidget">QWidget</a>.DrawChildren))<br>
+<a href="#CharacterOverlayWidget-render">render</a>(self,&nbsp;painter:&nbsp;QPainter&nbsp;|&nbsp;None,&nbsp;/,&nbsp;targetOffset:&nbsp;QPoint&nbsp;=&nbsp;QPoint(),&nbsp;sourceRegion:&nbsp;QRegion&nbsp;=&nbsp;QRegion(),&nbsp;flags:&nbsp;<a href="PyQt6.QtWidgets.html#QWidget">QWidget</a>.RenderFlag&nbsp;=&nbsp;<a href="PyQt6.QtWidgets.html#QWidget">QWidget</a>.RenderFlags(<a href="PyQt6.QtWidgets.html#QWidget">QWidget</a>.DrawWindowBackground|<a href="PyQt6.QtWidgets.html#QWidget">QWidget</a>.DrawChildren))</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-repaint"><strong>repaint</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-repaint">repaint</a>(self,&nbsp;/)<br>
+<a href="#CharacterOverlayWidget-repaint">repaint</a>(self,&nbsp;x:&nbsp;int,&nbsp;y:&nbsp;int,&nbsp;w:&nbsp;int,&nbsp;h:&nbsp;int,&nbsp;/)<br>
+<a href="#CharacterOverlayWidget-repaint">repaint</a>(self,&nbsp;a0:&nbsp;QRect,&nbsp;/)<br>
+<a href="#CharacterOverlayWidget-repaint">repaint</a>(self,&nbsp;a0:&nbsp;QRegion,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-resize"><strong>resize</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-resize">resize</a>(self,&nbsp;a0:&nbsp;QSize,&nbsp;/)<br>
+<a href="#CharacterOverlayWidget-resize">resize</a>(self,&nbsp;w:&nbsp;int,&nbsp;h:&nbsp;int,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-resizeEvent"><strong>resizeEvent</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-resizeEvent">resizeEvent</a>(self,&nbsp;a0:&nbsp;QResizeEvent&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-restoreGeometry"><strong>restoreGeometry</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-restoreGeometry">restoreGeometry</a>(self,&nbsp;geometry:&nbsp;QByteArray&nbsp;|&nbsp;bytes&nbsp;|&nbsp;bytearray&nbsp;|&nbsp;memoryview,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-saveGeometry"><strong>saveGeometry</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-saveGeometry">saveGeometry</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QByteArray</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-screen"><strong>screen</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-screen">screen</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QScreen&nbsp;|&nbsp;None</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-scroll"><strong>scroll</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-scroll">scroll</a>(self,&nbsp;dx:&nbsp;int,&nbsp;dy:&nbsp;int,&nbsp;/)<br>
+<a href="#CharacterOverlayWidget-scroll">scroll</a>(self,&nbsp;dx:&nbsp;int,&nbsp;dy:&nbsp;int,&nbsp;a2:&nbsp;QRect,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setAcceptDrops"><strong>setAcceptDrops</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setAcceptDrops">setAcceptDrops</a>(self,&nbsp;on:&nbsp;bool,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setAccessibleDescription"><strong>setAccessibleDescription</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setAccessibleDescription">setAccessibleDescription</a>(self,&nbsp;description:&nbsp;str&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setAccessibleIdentifier"><strong>setAccessibleIdentifier</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setAccessibleIdentifier">setAccessibleIdentifier</a>(self,&nbsp;identifier:&nbsp;str&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setAccessibleName"><strong>setAccessibleName</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setAccessibleName">setAccessibleName</a>(self,&nbsp;name:&nbsp;str&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setAttribute"><strong>setAttribute</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setAttribute">setAttribute</a>(self,&nbsp;attribute:&nbsp;Qt.WidgetAttribute,&nbsp;/,&nbsp;on:&nbsp;bool&nbsp;=&nbsp;True)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setAutoFillBackground"><strong>setAutoFillBackground</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setAutoFillBackground">setAutoFillBackground</a>(self,&nbsp;enabled:&nbsp;bool,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setBackgroundRole"><strong>setBackgroundRole</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setBackgroundRole">setBackgroundRole</a>(self,&nbsp;a0:&nbsp;QPalette.ColorRole,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setBaseSize"><strong>setBaseSize</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setBaseSize">setBaseSize</a>(self,&nbsp;basew:&nbsp;int,&nbsp;baseh:&nbsp;int,&nbsp;/)<br>
+<a href="#CharacterOverlayWidget-setBaseSize">setBaseSize</a>(self,&nbsp;s:&nbsp;QSize,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setContentsMargins"><strong>setContentsMargins</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setContentsMargins">setContentsMargins</a>(self,&nbsp;left:&nbsp;int,&nbsp;top:&nbsp;int,&nbsp;right:&nbsp;int,&nbsp;bottom:&nbsp;int,&nbsp;/)<br>
+<a href="#CharacterOverlayWidget-setContentsMargins">setContentsMargins</a>(self,&nbsp;margins:&nbsp;QMargins,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setContextMenuPolicy"><strong>setContextMenuPolicy</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setContextMenuPolicy">setContextMenuPolicy</a>(self,&nbsp;policy:&nbsp;Qt.ContextMenuPolicy,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setCursor"><strong>setCursor</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setCursor">setCursor</a>(self,&nbsp;a0:&nbsp;QCursor&nbsp;|&nbsp;Qt.CursorShape,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setDisabled"><strong>setDisabled</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setDisabled">setDisabled</a>(self,&nbsp;a0:&nbsp;bool,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setEnabled"><strong>setEnabled</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setEnabled">setEnabled</a>(self,&nbsp;a0:&nbsp;bool,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setFixedHeight"><strong>setFixedHeight</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setFixedHeight">setFixedHeight</a>(self,&nbsp;h:&nbsp;int,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setFixedSize"><strong>setFixedSize</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setFixedSize">setFixedSize</a>(self,&nbsp;a0:&nbsp;QSize,&nbsp;/)<br>
+<a href="#CharacterOverlayWidget-setFixedSize">setFixedSize</a>(self,&nbsp;w:&nbsp;int,&nbsp;h:&nbsp;int,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setFixedWidth"><strong>setFixedWidth</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setFixedWidth">setFixedWidth</a>(self,&nbsp;w:&nbsp;int,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setFocus"><strong>setFocus</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setFocus">setFocus</a>(self,&nbsp;/)<br>
+<a href="#CharacterOverlayWidget-setFocus">setFocus</a>(self,&nbsp;reason:&nbsp;Qt.FocusReason,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setFocusPolicy"><strong>setFocusPolicy</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setFocusPolicy">setFocusPolicy</a>(self,&nbsp;policy:&nbsp;Qt.FocusPolicy,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setFocusProxy"><strong>setFocusProxy</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setFocusProxy">setFocusProxy</a>(self,&nbsp;a0:&nbsp;Self,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setFont"><strong>setFont</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setFont">setFont</a>(self,&nbsp;a0:&nbsp;QFont,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setForegroundRole"><strong>setForegroundRole</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setForegroundRole">setForegroundRole</a>(self,&nbsp;a0:&nbsp;QPalette.ColorRole,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setGeometry"><strong>setGeometry</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setGeometry">setGeometry</a>(self,&nbsp;a0:&nbsp;QRect,&nbsp;/)<br>
+<a href="#CharacterOverlayWidget-setGeometry">setGeometry</a>(self,&nbsp;ax:&nbsp;int,&nbsp;ay:&nbsp;int,&nbsp;aw:&nbsp;int,&nbsp;ah:&nbsp;int,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setGraphicsEffect"><strong>setGraphicsEffect</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setGraphicsEffect">setGraphicsEffect</a>(self,&nbsp;effect:&nbsp;QGraphicsEffect&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setHidden"><strong>setHidden</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setHidden">setHidden</a>(self,&nbsp;hidden:&nbsp;bool,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setInputMethodHints"><strong>setInputMethodHints</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setInputMethodHints">setInputMethodHints</a>(self,&nbsp;hints:&nbsp;Qt.InputMethodHint,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setLayout"><strong>setLayout</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setLayout">setLayout</a>(self,&nbsp;a0:&nbsp;QLayout&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setLayoutDirection"><strong>setLayoutDirection</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setLayoutDirection">setLayoutDirection</a>(self,&nbsp;direction:&nbsp;Qt.LayoutDirection,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setLocale"><strong>setLocale</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setLocale">setLocale</a>(self,&nbsp;locale:&nbsp;QLocale,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setMask"><strong>setMask</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setMask">setMask</a>(self,&nbsp;a0:&nbsp;QBitmap,&nbsp;/)<br>
+<a href="#CharacterOverlayWidget-setMask">setMask</a>(self,&nbsp;a0:&nbsp;QRegion,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setMaximumHeight"><strong>setMaximumHeight</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setMaximumHeight">setMaximumHeight</a>(self,&nbsp;maxh:&nbsp;int,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setMaximumSize"><strong>setMaximumSize</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setMaximumSize">setMaximumSize</a>(self,&nbsp;maxw:&nbsp;int,&nbsp;maxh:&nbsp;int,&nbsp;/)<br>
+<a href="#CharacterOverlayWidget-setMaximumSize">setMaximumSize</a>(self,&nbsp;s:&nbsp;QSize,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setMaximumWidth"><strong>setMaximumWidth</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setMaximumWidth">setMaximumWidth</a>(self,&nbsp;maxw:&nbsp;int,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setMinimumHeight"><strong>setMinimumHeight</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setMinimumHeight">setMinimumHeight</a>(self,&nbsp;minh:&nbsp;int,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setMinimumSize"><strong>setMinimumSize</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setMinimumSize">setMinimumSize</a>(self,&nbsp;minw:&nbsp;int,&nbsp;minh:&nbsp;int,&nbsp;/)<br>
+<a href="#CharacterOverlayWidget-setMinimumSize">setMinimumSize</a>(self,&nbsp;s:&nbsp;QSize,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setMinimumWidth"><strong>setMinimumWidth</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setMinimumWidth">setMinimumWidth</a>(self,&nbsp;minw:&nbsp;int,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setMouseTracking"><strong>setMouseTracking</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setMouseTracking">setMouseTracking</a>(self,&nbsp;enable:&nbsp;bool,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setPalette"><strong>setPalette</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setPalette">setPalette</a>(self,&nbsp;a0:&nbsp;QPalette,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setParent"><strong>setParent</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setParent">setParent</a>(self,&nbsp;parent:&nbsp;Self,&nbsp;/)<br>
+<a href="#CharacterOverlayWidget-setParent">setParent</a>(self,&nbsp;parent:&nbsp;Self,&nbsp;f:&nbsp;Qt.WindowType,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setScreen"><strong>setScreen</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setScreen">setScreen</a>(self,&nbsp;a0:&nbsp;QScreen&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setShortcutAutoRepeat"><strong>setShortcutAutoRepeat</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setShortcutAutoRepeat">setShortcutAutoRepeat</a>(self,&nbsp;id:&nbsp;int,&nbsp;/,&nbsp;enabled:&nbsp;bool&nbsp;=&nbsp;True)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setShortcutEnabled"><strong>setShortcutEnabled</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setShortcutEnabled">setShortcutEnabled</a>(self,&nbsp;id:&nbsp;int,&nbsp;/,&nbsp;enabled:&nbsp;bool&nbsp;=&nbsp;True)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setSizeIncrement"><strong>setSizeIncrement</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setSizeIncrement">setSizeIncrement</a>(self,&nbsp;w:&nbsp;int,&nbsp;h:&nbsp;int,&nbsp;/)<br>
+<a href="#CharacterOverlayWidget-setSizeIncrement">setSizeIncrement</a>(self,&nbsp;s:&nbsp;QSize,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setSizePolicy"><strong>setSizePolicy</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setSizePolicy">setSizePolicy</a>(self,&nbsp;a0:&nbsp;QSizePolicy,&nbsp;/)<br>
+<a href="#CharacterOverlayWidget-setSizePolicy">setSizePolicy</a>(self,&nbsp;hor:&nbsp;QSizePolicy.Policy,&nbsp;ver:&nbsp;QSizePolicy.Policy,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setStatusTip"><strong>setStatusTip</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setStatusTip">setStatusTip</a>(self,&nbsp;a0:&nbsp;str&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setStyle"><strong>setStyle</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setStyle">setStyle</a>(self,&nbsp;a0:&nbsp;QStyle&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setStyleSheet"><strong>setStyleSheet</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setStyleSheet">setStyleSheet</a>(self,&nbsp;styleSheet:&nbsp;str&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setTabOrder"><strong>setTabOrder</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setTabOrder">setTabOrder</a>(a0:&nbsp;Self,&nbsp;a1:&nbsp;Self,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setTabletTracking"><strong>setTabletTracking</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setTabletTracking">setTabletTracking</a>(self,&nbsp;enable:&nbsp;bool,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setToolTip"><strong>setToolTip</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setToolTip">setToolTip</a>(self,&nbsp;a0:&nbsp;str&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setToolTipDuration"><strong>setToolTipDuration</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setToolTipDuration">setToolTipDuration</a>(self,&nbsp;msec:&nbsp;int,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setUpdatesEnabled"><strong>setUpdatesEnabled</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setUpdatesEnabled">setUpdatesEnabled</a>(self,&nbsp;enable:&nbsp;bool,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setVisible"><strong>setVisible</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setVisible">setVisible</a>(self,&nbsp;visible:&nbsp;bool,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setWhatsThis"><strong>setWhatsThis</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setWhatsThis">setWhatsThis</a>(self,&nbsp;a0:&nbsp;str&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setWindowFilePath"><strong>setWindowFilePath</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setWindowFilePath">setWindowFilePath</a>(self,&nbsp;filePath:&nbsp;str&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setWindowFlag"><strong>setWindowFlag</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setWindowFlag">setWindowFlag</a>(self,&nbsp;a0:&nbsp;Qt.WindowType,&nbsp;/,&nbsp;on:&nbsp;bool&nbsp;=&nbsp;True)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setWindowFlags"><strong>setWindowFlags</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setWindowFlags">setWindowFlags</a>(self,&nbsp;type:&nbsp;Qt.WindowType,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setWindowIcon"><strong>setWindowIcon</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setWindowIcon">setWindowIcon</a>(self,&nbsp;icon:&nbsp;QIcon,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setWindowIconText"><strong>setWindowIconText</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setWindowIconText">setWindowIconText</a>(self,&nbsp;a0:&nbsp;str&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setWindowModality"><strong>setWindowModality</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setWindowModality">setWindowModality</a>(self,&nbsp;windowModality:&nbsp;Qt.WindowModality,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setWindowModified"><strong>setWindowModified</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setWindowModified">setWindowModified</a>(self,&nbsp;a0:&nbsp;bool,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setWindowOpacity"><strong>setWindowOpacity</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setWindowOpacity">setWindowOpacity</a>(self,&nbsp;level:&nbsp;float,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setWindowRole"><strong>setWindowRole</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setWindowRole">setWindowRole</a>(self,&nbsp;a0:&nbsp;str&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setWindowState"><strong>setWindowState</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setWindowState">setWindowState</a>(self,&nbsp;state:&nbsp;Qt.WindowState,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setWindowTitle"><strong>setWindowTitle</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setWindowTitle">setWindowTitle</a>(self,&nbsp;a0:&nbsp;str&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-sharedPainter"><strong>sharedPainter</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-sharedPainter">sharedPainter</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QPainter&nbsp;|&nbsp;None</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-show"><strong>show</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-show">show</a>(self,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-showFullScreen"><strong>showFullScreen</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-showFullScreen">showFullScreen</a>(self,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-showMaximized"><strong>showMaximized</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-showMaximized">showMaximized</a>(self,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-showMinimized"><strong>showMinimized</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-showMinimized">showMinimized</a>(self,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-showNormal"><strong>showNormal</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-showNormal">showNormal</a>(self,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-size"><strong>size</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-size">size</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QSize</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-sizeHint"><strong>sizeHint</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-sizeHint">sizeHint</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QSize</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-sizeIncrement"><strong>sizeIncrement</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-sizeIncrement">sizeIncrement</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QSize</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-sizePolicy"><strong>sizePolicy</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-sizePolicy">sizePolicy</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QSizePolicy</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-stackUnder"><strong>stackUnder</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-stackUnder">stackUnder</a>(self,&nbsp;a0:&nbsp;Self,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-statusTip"><strong>statusTip</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-statusTip">statusTip</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;str</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-style"><strong>style</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-style">style</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QStyle&nbsp;|&nbsp;None</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-styleSheet"><strong>styleSheet</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-styleSheet">styleSheet</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;str</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-tabletEvent"><strong>tabletEvent</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-tabletEvent">tabletEvent</a>(self,&nbsp;a0:&nbsp;QTabletEvent&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-testAttribute"><strong>testAttribute</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-testAttribute">testAttribute</a>(self,&nbsp;attribute:&nbsp;Qt.WidgetAttribute,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-toolTip"><strong>toolTip</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-toolTip">toolTip</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;str</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-toolTipDuration"><strong>toolTipDuration</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-toolTipDuration">toolTipDuration</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;int</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-underMouse"><strong>underMouse</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-underMouse">underMouse</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-ungrabGesture"><strong>ungrabGesture</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-ungrabGesture">ungrabGesture</a>(self,&nbsp;type:&nbsp;Qt.GestureType,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-unsetCursor"><strong>unsetCursor</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-unsetCursor">unsetCursor</a>(self,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-unsetLayoutDirection"><strong>unsetLayoutDirection</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-unsetLayoutDirection">unsetLayoutDirection</a>(self,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-unsetLocale"><strong>unsetLocale</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-unsetLocale">unsetLocale</a>(self,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-update"><strong>update</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-update">update</a>(self,&nbsp;/)<br>
+<a href="#CharacterOverlayWidget-update">update</a>(self,&nbsp;a0:&nbsp;QRect,&nbsp;/)<br>
+<a href="#CharacterOverlayWidget-update">update</a>(self,&nbsp;a0:&nbsp;QRegion,&nbsp;/)<br>
+<a href="#CharacterOverlayWidget-update">update</a>(self,&nbsp;ax:&nbsp;int,&nbsp;ay:&nbsp;int,&nbsp;aw:&nbsp;int,&nbsp;ah:&nbsp;int,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-updateGeometry"><strong>updateGeometry</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-updateGeometry">updateGeometry</a>(self,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-updateMicroFocus"><strong>updateMicroFocus</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-updateMicroFocus">updateMicroFocus</a>(self,&nbsp;/,&nbsp;query:&nbsp;Qt.InputMethodQuery&nbsp;=&nbsp;Qt.ImQueryAll)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-updatesEnabled"><strong>updatesEnabled</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-updatesEnabled">updatesEnabled</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-visibleRegion"><strong>visibleRegion</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-visibleRegion">visibleRegion</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QRegion</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-whatsThis"><strong>whatsThis</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-whatsThis">whatsThis</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;str</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-wheelEvent"><strong>wheelEvent</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-wheelEvent">wheelEvent</a>(self,&nbsp;a0:&nbsp;QWheelEvent&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-width"><strong>width</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-width">width</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;int</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-winId"><strong>winId</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-winId">winId</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;PyQt6.sip.voidptr</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-window"><strong>window</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-window">window</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;Self</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-windowFilePath"><strong>windowFilePath</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-windowFilePath">windowFilePath</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;str</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-windowFlags"><strong>windowFlags</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-windowFlags">windowFlags</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;Qt.WindowType</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-windowHandle"><strong>windowHandle</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-windowHandle">windowHandle</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QWindow&nbsp;|&nbsp;None</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-windowIcon"><strong>windowIcon</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-windowIcon">windowIcon</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QIcon</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-windowIconText"><strong>windowIconText</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-windowIconText">windowIconText</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;str</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-windowModality"><strong>windowModality</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-windowModality">windowModality</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;Qt.WindowModality</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-windowOpacity"><strong>windowOpacity</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-windowOpacity">windowOpacity</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;float</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-windowRole"><strong>windowRole</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-windowRole">windowRole</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;str</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-windowState"><strong>windowState</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-windowState">windowState</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;Qt.WindowState</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-windowTitle"><strong>windowTitle</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-windowTitle">windowTitle</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;str</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-windowType"><strong>windowType</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-windowType">windowType</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;Qt.WindowType</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-x"><strong>x</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-x">x</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;int</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-y"><strong>y</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-y">y</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;int</span></dd></dl>
+
+<hr>
+Data and other attributes inherited from <a href="PyQt6.QtWidgets.html#QWidget">PyQt6.QtWidgets.QWidget</a>:<br>
+<dl><dt><strong>RenderFlag</strong> = &lt;flag 'RenderFlag'&gt;</dl>
+
+<hr>
+Methods inherited from <a href="PyQt6.QtCore.html#QObject">PyQt6.QtCore.QObject</a>:<br>
+<strong>destroyed</strong> = &lt;unbound PYQT_SIGNAL destroyed(QObject*)&gt;
+<strong>objectNameChanged</strong> = &lt;unbound PYQT_SIGNAL objectNameChanged(QString)&gt;
+<hr>
+Static methods inherited from <a href="PyQt6.QtCore.html#QObject">PyQt6.QtCore.QObject</a>:<br>
+<dl><dt><a name="CharacterOverlayWidget-__getattr__"><strong>__getattr__</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-__getattr__">__getattr__</a>(self,&nbsp;name:&nbsp;str&nbsp;|&nbsp;None,&nbsp;/)&nbsp;-&gt;&nbsp;Any</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-blockSignals"><strong>blockSignals</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-blockSignals">blockSignals</a>(self,&nbsp;b:&nbsp;bool,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-childEvent"><strong>childEvent</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-childEvent">childEvent</a>(self,&nbsp;a0:&nbsp;QChildEvent&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-children"><strong>children</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-children">children</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;list[QObject]</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-connectNotify"><strong>connectNotify</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-connectNotify">connectNotify</a>(self,&nbsp;signal:&nbsp;QMetaMethod,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-customEvent"><strong>customEvent</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-customEvent">customEvent</a>(self,&nbsp;a0:&nbsp;QEvent&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-deleteLater"><strong>deleteLater</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-deleteLater">deleteLater</a>(self,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-disconnect"><strong>disconnect</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-disconnect">disconnect</a>(a0:&nbsp;QMetaObject.Connection,&nbsp;/)&nbsp;-&gt;&nbsp;bool<br>
+<a href="#CharacterOverlayWidget-disconnect">disconnect</a>(self,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-disconnectNotify"><strong>disconnectNotify</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-disconnectNotify">disconnectNotify</a>(self,&nbsp;signal:&nbsp;QMetaMethod,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-dumpObjectInfo"><strong>dumpObjectInfo</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-dumpObjectInfo">dumpObjectInfo</a>(self,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-dumpObjectTree"><strong>dumpObjectTree</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-dumpObjectTree">dumpObjectTree</a>(self,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-dynamicPropertyNames"><strong>dynamicPropertyNames</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-dynamicPropertyNames">dynamicPropertyNames</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;list[QByteArray]</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-eventFilter"><strong>eventFilter</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-eventFilter">eventFilter</a>(self,&nbsp;a0:&nbsp;Self,&nbsp;a1:&nbsp;QEvent&nbsp;|&nbsp;None,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-findChild"><strong>findChild</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-findChild">findChild</a>(self,&nbsp;type:&nbsp;type[_QObjectT],&nbsp;/,&nbsp;name:&nbsp;str&nbsp;|&nbsp;None&nbsp;=&nbsp;'',&nbsp;options:&nbsp;Qt.FindChildOption&nbsp;=&nbsp;Qt.FindChildrenRecursively)&nbsp;-&gt;&nbsp;_QObjectT&nbsp;|&nbsp;None<br>
+<a href="#CharacterOverlayWidget-findChild">findChild</a>(self,&nbsp;types:&nbsp;tuple[type[_QObjectT],&nbsp;...],&nbsp;/,&nbsp;name:&nbsp;str&nbsp;|&nbsp;None&nbsp;=&nbsp;'',&nbsp;options:&nbsp;Qt.FindChildOption&nbsp;=&nbsp;Qt.FindChildrenRecursively)&nbsp;-&gt;&nbsp;_QObjectT&nbsp;|&nbsp;None</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-findChildren"><strong>findChildren</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-findChildren">findChildren</a>(self,&nbsp;type:&nbsp;type[_QObjectT],&nbsp;/,&nbsp;name:&nbsp;str&nbsp;|&nbsp;None&nbsp;=&nbsp;'',&nbsp;options:&nbsp;Qt.FindChildOption&nbsp;=&nbsp;Qt.FindChildrenRecursively)&nbsp;-&gt;&nbsp;list[_QObjectT]<br>
+<a href="#CharacterOverlayWidget-findChildren">findChildren</a>(self,&nbsp;types:&nbsp;tuple[type[_QObjectT],&nbsp;...],&nbsp;/,&nbsp;name:&nbsp;str&nbsp;|&nbsp;None&nbsp;=&nbsp;'',&nbsp;options:&nbsp;Qt.FindChildOption&nbsp;=&nbsp;Qt.FindChildrenRecursively)&nbsp;-&gt;&nbsp;list[_QObjectT]<br>
+<a href="#CharacterOverlayWidget-findChildren">findChildren</a>(self,&nbsp;type:&nbsp;type[_QObjectT],&nbsp;re:&nbsp;QRegularExpression,&nbsp;/,&nbsp;options:&nbsp;Qt.FindChildOption&nbsp;=&nbsp;Qt.FindChildrenRecursively)&nbsp;-&gt;&nbsp;list[_QObjectT]<br>
+<a href="#CharacterOverlayWidget-findChildren">findChildren</a>(self,&nbsp;types:&nbsp;tuple[type[_QObjectT],&nbsp;...],&nbsp;re:&nbsp;QRegularExpression,&nbsp;/,&nbsp;options:&nbsp;Qt.FindChildOption&nbsp;=&nbsp;Qt.FindChildrenRecursively)&nbsp;-&gt;&nbsp;list[_QObjectT]</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-inherits"><strong>inherits</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-inherits">inherits</a>(self,&nbsp;classname:&nbsp;str&nbsp;|&nbsp;None,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-installEventFilter"><strong>installEventFilter</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-installEventFilter">installEventFilter</a>(self,&nbsp;a0:&nbsp;Self,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-isQmlExposed"><strong>isQmlExposed</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-isQmlExposed">isQmlExposed</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-isQuickItemType"><strong>isQuickItemType</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-isQuickItemType">isQuickItemType</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-isSignalConnected"><strong>isSignalConnected</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-isSignalConnected">isSignalConnected</a>(self,&nbsp;signal:&nbsp;QMetaMethod,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-isWidgetType"><strong>isWidgetType</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-isWidgetType">isWidgetType</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-isWindowType"><strong>isWindowType</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-isWindowType">isWindowType</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-killTimer"><strong>killTimer</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-killTimer">killTimer</a>(self,&nbsp;id:&nbsp;int,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-metaObject"><strong>metaObject</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-metaObject">metaObject</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QMetaObject&nbsp;|&nbsp;None</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-moveToThread"><strong>moveToThread</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-moveToThread">moveToThread</a>(self,&nbsp;thread:&nbsp;QThread&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-objectName"><strong>objectName</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-objectName">objectName</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;str</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-parent"><strong>parent</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-parent">parent</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;Self</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-property"><strong>property</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-property">property</a>(self,&nbsp;name:&nbsp;str&nbsp;|&nbsp;None,&nbsp;/)&nbsp;-&gt;&nbsp;Any</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-pyqtConfigure"><strong>pyqtConfigure</strong></a>(...)</dt><dd><span class="code">QObject.<a href="#CharacterOverlayWidget-pyqtConfigure">pyqtConfigure</a>(...)<br>
+&nbsp;<br>
+Each&nbsp;keyword&nbsp;argument&nbsp;is&nbsp;either&nbsp;the&nbsp;name&nbsp;of&nbsp;a&nbsp;Qt&nbsp;property&nbsp;or&nbsp;a&nbsp;Qt&nbsp;signal.<br>
+For&nbsp;properties&nbsp;the&nbsp;property&nbsp;is&nbsp;set&nbsp;to&nbsp;the&nbsp;given&nbsp;value&nbsp;which&nbsp;should&nbsp;be&nbsp;of&nbsp;an<br>
+appropriate&nbsp;type.<br>
+For&nbsp;signals&nbsp;the&nbsp;signal&nbsp;is&nbsp;connected&nbsp;to&nbsp;the&nbsp;given&nbsp;value&nbsp;which&nbsp;should&nbsp;be&nbsp;a<br>
+callable.</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-receivers"><strong>receivers</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-receivers">receivers</a>(self,&nbsp;signal:&nbsp;PYQT_SIGNAL,&nbsp;/)&nbsp;-&gt;&nbsp;int</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-removeEventFilter"><strong>removeEventFilter</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-removeEventFilter">removeEventFilter</a>(self,&nbsp;a0:&nbsp;Self,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-sender"><strong>sender</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-sender">sender</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;Self</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-senderSignalIndex"><strong>senderSignalIndex</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-senderSignalIndex">senderSignalIndex</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;int</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setObjectName"><strong>setObjectName</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setObjectName">setObjectName</a>(self,&nbsp;name:&nbsp;QByteArray&nbsp;|&nbsp;bytes&nbsp;|&nbsp;bytearray&nbsp;|&nbsp;memoryview&nbsp;|&nbsp;str&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-setProperty"><strong>setProperty</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-setProperty">setProperty</a>(self,&nbsp;name:&nbsp;str&nbsp;|&nbsp;None,&nbsp;value:&nbsp;Any,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-signalsBlocked"><strong>signalsBlocked</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-signalsBlocked">signalsBlocked</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-startTimer"><strong>startTimer</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-startTimer">startTimer</a>(self,&nbsp;interval:&nbsp;int,&nbsp;/,&nbsp;timerType:&nbsp;Qt.TimerType&nbsp;=&nbsp;Qt.CoarseTimer)&nbsp;-&gt;&nbsp;int</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-thread"><strong>thread</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-thread">thread</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QThread&nbsp;|&nbsp;None</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-timerEvent"><strong>timerEvent</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-timerEvent">timerEvent</a>(self,&nbsp;a0:&nbsp;QTimerEvent&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-tr"><strong>tr</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-tr">tr</a>(sourceText:&nbsp;str&nbsp;|&nbsp;None,&nbsp;/,&nbsp;disambiguation:&nbsp;str&nbsp;|&nbsp;None&nbsp;=&nbsp;None,&nbsp;n:&nbsp;int&nbsp;=&nbsp;-1)&nbsp;-&gt;&nbsp;str</span></dd></dl>
+
+<hr>
+Data descriptors inherited from <a href="PyQt6.QtCore.html#QObject">PyQt6.QtCore.QObject</a>:<br>
+<dl><dt><strong>__weakref__</strong></dt>
+<dd><span class="code">list&nbsp;of&nbsp;weak&nbsp;references&nbsp;to&nbsp;the&nbsp;object</span></dd>
+</dl>
+<hr>
+Data and other attributes inherited from <a href="PyQt6.QtCore.html#QObject">PyQt6.QtCore.QObject</a>:<br>
+<dl><dt><strong>staticMetaObject</strong> = &lt;PyQt6.QtCore.QMetaObject object&gt;</dl>
+
+<hr>
+Static methods inherited from <a href="PyQt6.QtGui.html#QPaintDevice">PyQt6.QtGui.QPaintDevice</a>:<br>
+<dl><dt><a name="CharacterOverlayWidget-colorCount"><strong>colorCount</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-colorCount">colorCount</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;int</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-depth"><strong>depth</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-depth">depth</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;int</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-devicePixelRatio"><strong>devicePixelRatio</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-devicePixelRatio">devicePixelRatio</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;float</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-devicePixelRatioF"><strong>devicePixelRatioF</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-devicePixelRatioF">devicePixelRatioF</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;float</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-devicePixelRatioFScale"><strong>devicePixelRatioFScale</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-devicePixelRatioFScale">devicePixelRatioFScale</a>()&nbsp;-&gt;&nbsp;float</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-heightMM"><strong>heightMM</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-heightMM">heightMM</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;int</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-logicalDpiX"><strong>logicalDpiX</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-logicalDpiX">logicalDpiX</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;int</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-logicalDpiY"><strong>logicalDpiY</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-logicalDpiY">logicalDpiY</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;int</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-paintingActive"><strong>paintingActive</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-paintingActive">paintingActive</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-physicalDpiX"><strong>physicalDpiX</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-physicalDpiX">physicalDpiX</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;int</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-physicalDpiY"><strong>physicalDpiY</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-physicalDpiY">physicalDpiY</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;int</span></dd></dl>
+
+<dl><dt><a name="CharacterOverlayWidget-widthMM"><strong>widthMM</strong></a>(...)</dt><dd><span class="code"><a href="#CharacterOverlayWidget-widthMM">widthMM</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;int</span></dd></dl>
+
+<hr>
+Data and other attributes inherited from <a href="PyQt6.QtGui.html#QPaintDevice">PyQt6.QtGui.QPaintDevice</a>:<br>
+<dl><dt><strong>PaintDeviceMetric</strong> = &lt;enum 'PaintDeviceMetric'&gt;</dl>
+
+<hr>
+Static methods inherited from <a href="PyQt6.sip.html#simplewrapper">PyQt6.sip.simplewrapper</a>:<br>
+<dl><dt><a name="CharacterOverlayWidget-__new__"><strong>__new__</strong></a>(*args, **kwargs)<span class="grey"><span class="heading-text"> class method of <a href="PyQt6.sip.html#simplewrapper">PyQt6.sip.simplewrapper</a></span></span></dt><dd><span class="code">Create&nbsp;and&nbsp;return&nbsp;a&nbsp;new&nbsp;object.&nbsp;&nbsp;See&nbsp;help(type)&nbsp;for&nbsp;accurate&nbsp;signature.</span></dd></dl>
+
+<hr>
+Data descriptors inherited from <a href="PyQt6.sip.html#simplewrapper">PyQt6.sip.simplewrapper</a>:<br>
+<dl><dt><strong>__dict__</strong></dt>
+</dl>
+</td></tr></table></td></tr></table><p>
+<table class="section">
+<tr class="decor data-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Data</strong></td></tr>
+
+<tr><td class="decor data-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><strong>BOUNCE_DURATION_MS</strong> = 450<br>
+<strong>BOUNCE_OFFSET_PX</strong> = 10<br>
+<strong>DRAG_THRESHOLD_PX</strong> = 5<br>
+<strong>Dict</strong> = typing.Dict<br>
+<strong>MOOD_FILENAMES</strong> = {&lt;CompanionMood.HAPPY: 'happy'&gt;: 'happy.png', &lt;CompanionMood.NEUTRAL: 'neutral'&gt;: 'neutral.png', &lt;CompanionMood.SAD: 'sad'&gt;: 'sad.png', &lt;CompanionMood.SLEEPING: 'sleeping'&gt;: 'sleep.png'}<br>
+<strong>Optional</strong> = typing.Optional<br>
+<strong>PET_HAPPY_DURATION_MS</strong> = 3000<br>
+<strong>SCREEN_MARGIN_PX</strong> = 24<br>
+<strong>SPRITE_SIZE_PX</strong> = 160<br>
+<strong>__annotations__</strong> = {'MOOD_FILENAMES': typing.Dict[domain.models.CompanionMood, str]}<br>
+<strong>logger</strong> = &lt;Logger presentation.overlay_widget (WARNING)&gt;</td></tr></table>
+</body></html>

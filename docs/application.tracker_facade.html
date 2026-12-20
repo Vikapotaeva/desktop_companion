@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Python: module application.tracker_facade</title>
+</head><body>
+
+<table class="heading">
+<tr class="heading-text decor">
+<td class="title">&nbsp;<br><strong class="title"><a href="application.html" class="white">application</a>.tracker_facade</strong></td>
+<td class="extra"><a href=".">index</a><br><a href="file:/Users/yarabaevaangelina/project/desktop_companion/application/tracker_facade.py">/Users/yarabaevaangelina/project/desktop_companion/application/tracker_facade.py</a></td></tr></table>
+    <p></p>
+<p>
+<table class="section">
+<tr class="decor pkg-content-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Modules</strong></td></tr>
+
+<tr><td class="decor pkg-content-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><table><tr><td class="multicolumn"><a href="logging.html">logging</a><br>
+</td><td class="multicolumn"><a href="threading.html">threading</a><br>
+</td><td class="multicolumn"></td><td class="multicolumn"></td></tr></table></td></tr></table><p>
+<table class="section">
+<tr class="decor index-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Classes</strong></td></tr>
+
+<tr><td class="decor index-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><dl>
+<dt class="heading-text"><a href="builtins.html#object">builtins.object</a>
+</dt><dd>
+<dl>
+<dt class="heading-text"><a href="application.tracker_facade.html#MonitoringFacade">MonitoringFacade</a>
+</dt></dl>
+</dd>
+</dl>
+ <p>
+<table class="section">
+<tr class="decor title-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><a name="MonitoringFacade">class <strong>MonitoringFacade</strong></a>(<a href="builtins.html#object">builtins.object</a>)</td></tr>
+
+<tr><td class="decor title-decor" rowspan=2><span class="code">&nbsp;&nbsp;&nbsp;</span></td>
+<td class="decor title-decor" colspan=2><span class="code"><a href="#MonitoringFacade">MonitoringFacade</a>(<br>
+&nbsp;&nbsp;&nbsp;&nbsp;monitor:&nbsp;domain.interfaces.ISystemMonitor,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;repository:&nbsp;domain.interfaces.IActivityRepository,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;context:&nbsp;Optional[domain.states.CompanionContext]&nbsp;=&nbsp;None,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;poll_interval_sec:&nbsp;float&nbsp;=&nbsp;3.0<br>
+)&nbsp;-&amp;gt;&nbsp;None<br>
+&nbsp;<br>
+Фасад,&nbsp;координирующий&nbsp;трекинг,&nbsp;запись&nbsp;в&nbsp;БД&nbsp;и&nbsp;реакции&nbsp;персонажа.<br>&nbsp;</span></td></tr>
+<tr><td>&nbsp;</td>
+<td class="singlecolumn">Methods defined here:<br>
+<dl><dt><a name="MonitoringFacade-__init__"><strong>__init__</strong></a>(
+    self,
+    monitor: domain.interfaces.ISystemMonitor,
+    repository: domain.interfaces.IActivityRepository,
+    context: Optional[domain.states.CompanionContext] = None,
+    poll_interval_sec: float = 3.0
+) -&gt; None</dt><dd><span class="code">Initialize&nbsp;self.&nbsp;&nbsp;See&nbsp;help(type(self))&nbsp;for&nbsp;accurate&nbsp;signature.</span></dd></dl>
+
+<dl><dt><a name="MonitoringFacade-attach_observer"><strong>attach_observer</strong></a>(self, observer: domain.interfaces.IMoodObserver) -&gt; None</dt><dd><span class="code">Подписать&nbsp;компонент&nbsp;UI&nbsp;на&nbsp;смену&nbsp;настроения&nbsp;персонажа.</span></dd></dl>
+
+<dl><dt><a name="MonitoringFacade-detach_observer"><strong>detach_observer</strong></a>(self, observer: domain.interfaces.IMoodObserver) -&gt; None</dt><dd><span class="code">Отписать&nbsp;компонент&nbsp;UI&nbsp;от&nbsp;уведомлений.</span></dd></dl>
+
+<dl><dt><a name="MonitoringFacade-execute_single_tick"><strong>execute_single_tick</strong></a>(self) -&gt; None</dt><dd><span class="code">Один&nbsp;шаг&nbsp;опроса:&nbsp;выделен&nbsp;отдельно&nbsp;для&nbsp;простоты&nbsp;юнит-тестирования.</span></dd></dl>
+
+<dl><dt><a name="MonitoringFacade-get_today_summary"><strong>get_today_summary</strong></a>(self) -&gt; domain.models.DailySummary</dt><dd><span class="code">Получить&nbsp;сводку&nbsp;за&nbsp;текущий&nbsp;день&nbsp;для&nbsp;окна&nbsp;аналитики.</span></dd></dl>
+
+<dl><dt><a name="MonitoringFacade-pause"><strong>pause</strong></a>(self) -&gt; None</dt><dd><span class="code">Поставить&nbsp;трекинг&nbsp;на&nbsp;паузу&nbsp;(например,&nbsp;из&nbsp;меню-бара).</span></dd></dl>
+
+<dl><dt><a name="MonitoringFacade-reload_rules"><strong>reload_rules</strong></a>(self) -&gt; None</dt><dd><span class="code">Обновить&nbsp;кэш&nbsp;правил&nbsp;категоризации&nbsp;из&nbsp;базы&nbsp;данных.</span></dd></dl>
+
+<dl><dt><a name="MonitoringFacade-resume"><strong>resume</strong></a>(self) -&gt; None</dt><dd><span class="code">Возобновить&nbsp;трекинг&nbsp;после&nbsp;паузы.</span></dd></dl>
+
+<dl><dt><a name="MonitoringFacade-start"><strong>start</strong></a>(self) -&gt; None</dt><dd><span class="code">Инициализировать&nbsp;БД,&nbsp;загрузить&nbsp;правила&nbsp;и&nbsp;запустить&nbsp;фоновый&nbsp;цикл.</span></dd></dl>
+
+<dl><dt><a name="MonitoringFacade-stop"><strong>stop</strong></a>(self) -&gt; None</dt><dd><span class="code">Корректно&nbsp;остановить&nbsp;фоновый&nbsp;поток&nbsp;и&nbsp;закрыть&nbsp;пул&nbsp;БД.</span></dd></dl>
+
+<hr>
+Data descriptors defined here:<br>
+<dl><dt><strong>__dict__</strong></dt>
+<dd><span class="code">dictionary&nbsp;for&nbsp;instance&nbsp;variables</span></dd>
+</dl>
+<dl><dt><strong>__weakref__</strong></dt>
+<dd><span class="code">list&nbsp;of&nbsp;weak&nbsp;references&nbsp;to&nbsp;the&nbsp;object</span></dd>
+</dl>
+</td></tr></table></td></tr></table><p>
+<table class="section">
+<tr class="decor data-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Data</strong></td></tr>
+
+<tr><td class="decor data-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><strong>DEFAULT_POLL_INTERVAL_SEC</strong> = 3.0<br>
+<strong>Dict</strong> = typing.Dict<br>
+<strong>IDLE_SLEEP_THRESHOLD_SEC</strong> = 30<br>
+<strong>Optional</strong> = typing.Optional<br>
+<strong>logger</strong> = &lt;Logger application.tracker_facade (WARNING)&gt;</td></tr></table>
+</body></html>

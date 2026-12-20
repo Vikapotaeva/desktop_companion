@@ -30,9 +30,11 @@ class SystemTrayController:
         self._tray_icon.setContextMenu(self._menu)
 
     def show(self) -> None:
+        """Показать значок в системном меню."""
         self._tray_icon.show()
 
     def hide(self) -> None:
+        """Скрыть значок системного меню."""
         self._tray_icon.hide()
 
     def _build_menu(self) -> QMenu:

@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Python: module presentation.analytics_window</title>
+</head><body>
+
+<table class="heading">
+<tr class="heading-text decor">
+<td class="title">&nbsp;<br><strong class="title"><a href="presentation.html" class="white">presentation</a>.analytics_window</strong></td>
+<td class="extra"><a href=".">index</a><br><a href="file:/Users/yarabaevaangelina/project/desktop_companion/presentation/analytics_window.py">/Users/yarabaevaangelina/project/desktop_companion/presentation/analytics_window.py</a></td></tr></table>
+    <p></p>
+<p>
+<table class="section">
+<tr class="decor index-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Classes</strong></td></tr>
+
+<tr><td class="decor index-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><dl>
+<dt class="heading-text"><a href="PyQt6.QtWidgets.html#QWidget">PyQt6.QtWidgets.QWidget</a>(<a href="PyQt6.QtCore.html#QObject">PyQt6.QtCore.QObject</a>, <a href="PyQt6.QtGui.html#QPaintDevice">PyQt6.QtGui.QPaintDevice</a>)
+</dt><dd>
+<dl>
+<dt class="heading-text"><a href="presentation.analytics_window.html#AnalyticsWindow">AnalyticsWindow</a>
+</dt></dl>
+</dd>
+</dl>
+ <p>
+<table class="section">
+<tr class="decor title-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><a name="AnalyticsWindow">class <strong>AnalyticsWindow</strong></a>(<a href="PyQt6.QtWidgets.html#QWidget">PyQt6.QtWidgets.QWidget</a>)</td></tr>
+
+<tr><td class="decor title-decor" rowspan=2><span class="code">&nbsp;&nbsp;&nbsp;</span></td>
+<td class="decor title-decor" colspan=2><span class="code"><a href="#AnalyticsWindow">AnalyticsWindow</a>(summary_provider:&nbsp;Callable[[],&nbsp;domain.models.DailySummary])&nbsp;-&amp;gt;&nbsp;None<br>
+&nbsp;<br>
+Окно&nbsp;дневной&nbsp;статистики&nbsp;с&nbsp;графиками&nbsp;Matplotlib&nbsp;внутри&nbsp;PyQt6.<br>&nbsp;</span></td></tr>
+<tr><td>&nbsp;</td>
+<td class="singlecolumn"><dl><dt>Method resolution order:</dt>
+<dd><a href="presentation.analytics_window.html#AnalyticsWindow">AnalyticsWindow</a></dd>
+<dd><a href="PyQt6.QtWidgets.html#QWidget">PyQt6.QtWidgets.QWidget</a></dd>
+<dd><a href="PyQt6.QtCore.html#QObject">PyQt6.QtCore.QObject</a></dd>
+<dd><a href="PyQt6.sip.html#wrapper">PyQt6.sip.wrapper</a></dd>
+<dd><a href="PyQt6.QtGui.html#QPaintDevice">PyQt6.QtGui.QPaintDevice</a></dd>
+<dd><a href="PyQt6.sip.html#simplewrapper">PyQt6.sip.simplewrapper</a></dd>
+<dd><a href="builtins.html#object">builtins.object</a></dd>
+</dl>
+<hr>
+Methods defined here:<br>
+<dl><dt><a name="AnalyticsWindow-__init__"><strong>__init__</strong></a>(self, summary_provider: Callable[[], domain.models.DailySummary]) -&gt; None</dt><dd><span class="code">Initialize&nbsp;self.&nbsp;&nbsp;See&nbsp;help(type(self))&nbsp;for&nbsp;accurate&nbsp;signature.</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-refresh_charts"><strong>refresh_charts</strong></a>(self) -&gt; None</dt><dd><span class="code">Запросить&nbsp;статистику&nbsp;за&nbsp;сегодня&nbsp;и&nbsp;перерисовать&nbsp;обе&nbsp;диаграммы.</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-show_and_refresh"><strong>show_and_refresh</strong></a>(self) -&gt; None</dt><dd><span class="code">Обновить&nbsp;графики&nbsp;актуальными&nbsp;данными&nbsp;и&nbsp;вывести&nbsp;окно&nbsp;на&nbsp;передний&nbsp;план.</span></dd></dl>
+
+<hr>
+Methods inherited from <a href="PyQt6.QtWidgets.html#QWidget">PyQt6.QtWidgets.QWidget</a>:<br>
+<strong>customContextMenuRequested</strong> = &lt;unbound PYQT_SIGNAL customContextMenuRequested(QPoint)&gt;
+<strong>windowIconChanged</strong> = &lt;unbound PYQT_SIGNAL windowIconChanged(QIcon)&gt;
+<strong>windowIconTextChanged</strong> = &lt;unbound PYQT_SIGNAL windowIconTextChanged(QString)&gt;
+<strong>windowTitleChanged</strong> = &lt;unbound PYQT_SIGNAL windowTitleChanged(QString)&gt;
+<hr>
+Static methods inherited from <a href="PyQt6.QtWidgets.html#QWidget">PyQt6.QtWidgets.QWidget</a>:<br>
+<dl><dt><a name="AnalyticsWindow-acceptDrops"><strong>acceptDrops</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-acceptDrops">acceptDrops</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-accessibleDescription"><strong>accessibleDescription</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-accessibleDescription">accessibleDescription</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;str</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-accessibleIdentifier"><strong>accessibleIdentifier</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-accessibleIdentifier">accessibleIdentifier</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;str</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-accessibleName"><strong>accessibleName</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-accessibleName">accessibleName</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;str</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-actionEvent"><strong>actionEvent</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-actionEvent">actionEvent</a>(self,&nbsp;a0:&nbsp;QActionEvent&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-actions"><strong>actions</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-actions">actions</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;list[QAction]</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-activateWindow"><strong>activateWindow</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-activateWindow">activateWindow</a>(self,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-addAction"><strong>addAction</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-addAction">addAction</a>(self,&nbsp;icon:&nbsp;QIcon,&nbsp;text:&nbsp;str&nbsp;|&nbsp;None,&nbsp;/)&nbsp;-&gt;&nbsp;QAction&nbsp;|&nbsp;None<br>
+<a href="#AnalyticsWindow-addAction">addAction</a>(self,&nbsp;icon:&nbsp;QIcon,&nbsp;text:&nbsp;str&nbsp;|&nbsp;None,&nbsp;slot:&nbsp;PYQT_SLOT,&nbsp;/,&nbsp;type:&nbsp;Qt.ConnectionType&nbsp;=&nbsp;Qt.AutoConnection)&nbsp;-&gt;&nbsp;QAction&nbsp;|&nbsp;None<br>
+<a href="#AnalyticsWindow-addAction">addAction</a>(self,&nbsp;icon:&nbsp;QIcon,&nbsp;text:&nbsp;str&nbsp;|&nbsp;None,&nbsp;shortcut:&nbsp;QKeySequence&nbsp;|&nbsp;QKeySequence.StandardKey&nbsp;|&nbsp;str&nbsp;|&nbsp;None&nbsp;|&nbsp;int,&nbsp;/)&nbsp;-&gt;&nbsp;QAction&nbsp;|&nbsp;None<br>
+<a href="#AnalyticsWindow-addAction">addAction</a>(self,&nbsp;icon:&nbsp;QIcon,&nbsp;text:&nbsp;str&nbsp;|&nbsp;None,&nbsp;shortcut:&nbsp;QKeySequence&nbsp;|&nbsp;QKeySequence.StandardKey&nbsp;|&nbsp;str&nbsp;|&nbsp;None&nbsp;|&nbsp;int,&nbsp;slot:&nbsp;PYQT_SLOT,&nbsp;/,&nbsp;type:&nbsp;Qt.ConnectionType&nbsp;=&nbsp;Qt.AutoConnection)&nbsp;-&gt;&nbsp;QAction&nbsp;|&nbsp;None<br>
+<a href="#AnalyticsWindow-addAction">addAction</a>(self,&nbsp;text:&nbsp;str&nbsp;|&nbsp;None,&nbsp;/)&nbsp;-&gt;&nbsp;QAction&nbsp;|&nbsp;None<br>
+<a href="#AnalyticsWindow-addAction">addAction</a>(self,&nbsp;text:&nbsp;str&nbsp;|&nbsp;None,&nbsp;shortcut:&nbsp;QKeySequence&nbsp;|&nbsp;QKeySequence.StandardKey&nbsp;|&nbsp;str&nbsp;|&nbsp;None&nbsp;|&nbsp;int,&nbsp;/)&nbsp;-&gt;&nbsp;QAction&nbsp;|&nbsp;None<br>
+<a href="#AnalyticsWindow-addAction">addAction</a>(self,&nbsp;text:&nbsp;str&nbsp;|&nbsp;None,&nbsp;slot:&nbsp;PYQT_SLOT,&nbsp;/,&nbsp;type:&nbsp;Qt.ConnectionType&nbsp;=&nbsp;Qt.AutoConnection)&nbsp;-&gt;&nbsp;QAction&nbsp;|&nbsp;None<br>
+<a href="#AnalyticsWindow-addAction">addAction</a>(self,&nbsp;text:&nbsp;str&nbsp;|&nbsp;None,&nbsp;shortcut:&nbsp;QKeySequence&nbsp;|&nbsp;QKeySequence.StandardKey&nbsp;|&nbsp;str&nbsp;|&nbsp;None&nbsp;|&nbsp;int,&nbsp;slot:&nbsp;PYQT_SLOT,&nbsp;/,&nbsp;type:&nbsp;Qt.ConnectionType&nbsp;=&nbsp;Qt.AutoConnection)&nbsp;-&gt;&nbsp;QAction&nbsp;|&nbsp;None<br>
+<a href="#AnalyticsWindow-addAction">addAction</a>(self,&nbsp;action:&nbsp;QAction&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-addActions"><strong>addActions</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-addActions">addActions</a>(self,&nbsp;actions:&nbsp;Iterable[QAction],&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-adjustSize"><strong>adjustSize</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-adjustSize">adjustSize</a>(self,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-autoFillBackground"><strong>autoFillBackground</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-autoFillBackground">autoFillBackground</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-backgroundRole"><strong>backgroundRole</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-backgroundRole">backgroundRole</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QPalette.ColorRole</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-baseSize"><strong>baseSize</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-baseSize">baseSize</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QSize</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-changeEvent"><strong>changeEvent</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-changeEvent">changeEvent</a>(self,&nbsp;a0:&nbsp;QEvent&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-childAt"><strong>childAt</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-childAt">childAt</a>(self,&nbsp;p:&nbsp;QPoint,&nbsp;/)&nbsp;-&gt;&nbsp;Self<br>
+<a href="#AnalyticsWindow-childAt">childAt</a>(self,&nbsp;p:&nbsp;QPointF,&nbsp;/)&nbsp;-&gt;&nbsp;Self<br>
+<a href="#AnalyticsWindow-childAt">childAt</a>(self,&nbsp;ax:&nbsp;int,&nbsp;ay:&nbsp;int,&nbsp;/)&nbsp;-&gt;&nbsp;Self</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-childrenRect"><strong>childrenRect</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-childrenRect">childrenRect</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QRect</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-childrenRegion"><strong>childrenRegion</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-childrenRegion">childrenRegion</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QRegion</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-clearFocus"><strong>clearFocus</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-clearFocus">clearFocus</a>(self,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-clearMask"><strong>clearMask</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-clearMask">clearMask</a>(self,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-close"><strong>close</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-close">close</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-closeEvent"><strong>closeEvent</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-closeEvent">closeEvent</a>(self,&nbsp;a0:&nbsp;QCloseEvent&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-contentsMargins"><strong>contentsMargins</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-contentsMargins">contentsMargins</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QMargins</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-contentsRect"><strong>contentsRect</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-contentsRect">contentsRect</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QRect</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-contextMenuEvent"><strong>contextMenuEvent</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-contextMenuEvent">contextMenuEvent</a>(self,&nbsp;a0:&nbsp;QContextMenuEvent&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-contextMenuPolicy"><strong>contextMenuPolicy</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-contextMenuPolicy">contextMenuPolicy</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;Qt.ContextMenuPolicy</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-create"><strong>create</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-create">create</a>(self,&nbsp;/,&nbsp;window:&nbsp;PyQt6.sip.voidptr&nbsp;=&nbsp;None,&nbsp;initializeWindow:&nbsp;bool&nbsp;=&nbsp;True,&nbsp;destroyOldWindow:&nbsp;bool&nbsp;=&nbsp;True)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-createWindowContainer"><strong>createWindowContainer</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-createWindowContainer">createWindowContainer</a>(window:&nbsp;QWindow&nbsp;|&nbsp;None,&nbsp;/,&nbsp;parent:&nbsp;Self&nbsp;=&nbsp;None,&nbsp;flags:&nbsp;Qt.WindowType&nbsp;=&nbsp;Qt.WindowFlags())&nbsp;-&gt;&nbsp;<a href="PyQt6.QtWidgets.html#QWidget">QWidget</a></span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-cursor"><strong>cursor</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-cursor">cursor</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QCursor</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-destroy"><strong>destroy</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-destroy">destroy</a>(self,&nbsp;/,&nbsp;destroyWindow:&nbsp;bool&nbsp;=&nbsp;True,&nbsp;destroySubWindows:&nbsp;bool&nbsp;=&nbsp;True)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-devType"><strong>devType</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-devType">devType</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;int</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-dragEnterEvent"><strong>dragEnterEvent</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-dragEnterEvent">dragEnterEvent</a>(self,&nbsp;a0:&nbsp;QDragEnterEvent&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-dragLeaveEvent"><strong>dragLeaveEvent</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-dragLeaveEvent">dragLeaveEvent</a>(self,&nbsp;a0:&nbsp;QDragLeaveEvent&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-dragMoveEvent"><strong>dragMoveEvent</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-dragMoveEvent">dragMoveEvent</a>(self,&nbsp;a0:&nbsp;QDragMoveEvent&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-dropEvent"><strong>dropEvent</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-dropEvent">dropEvent</a>(self,&nbsp;a0:&nbsp;QDropEvent&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-effectiveWinId"><strong>effectiveWinId</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-effectiveWinId">effectiveWinId</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;PyQt6.sip.voidptr</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-ensurePolished"><strong>ensurePolished</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-ensurePolished">ensurePolished</a>(self,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-enterEvent"><strong>enterEvent</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-enterEvent">enterEvent</a>(self,&nbsp;event:&nbsp;QEnterEvent&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-event"><strong>event</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-event">event</a>(self,&nbsp;a0:&nbsp;QEvent&nbsp;|&nbsp;None,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-find"><strong>find</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-find">find</a>(a0:&nbsp;PyQt6.sip.voidptr,&nbsp;/)&nbsp;-&gt;&nbsp;Self</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-focusInEvent"><strong>focusInEvent</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-focusInEvent">focusInEvent</a>(self,&nbsp;a0:&nbsp;QFocusEvent&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-focusNextChild"><strong>focusNextChild</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-focusNextChild">focusNextChild</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-focusNextPrevChild"><strong>focusNextPrevChild</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-focusNextPrevChild">focusNextPrevChild</a>(self,&nbsp;next:&nbsp;bool,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-focusOutEvent"><strong>focusOutEvent</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-focusOutEvent">focusOutEvent</a>(self,&nbsp;a0:&nbsp;QFocusEvent&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-focusPolicy"><strong>focusPolicy</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-focusPolicy">focusPolicy</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;Qt.FocusPolicy</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-focusPreviousChild"><strong>focusPreviousChild</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-focusPreviousChild">focusPreviousChild</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-focusProxy"><strong>focusProxy</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-focusProxy">focusProxy</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;Self</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-focusWidget"><strong>focusWidget</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-focusWidget">focusWidget</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;Self</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-font"><strong>font</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-font">font</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QFont</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-fontInfo"><strong>fontInfo</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-fontInfo">fontInfo</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QFontInfo</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-fontMetrics"><strong>fontMetrics</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-fontMetrics">fontMetrics</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QFontMetrics</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-foregroundRole"><strong>foregroundRole</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-foregroundRole">foregroundRole</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QPalette.ColorRole</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-frameGeometry"><strong>frameGeometry</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-frameGeometry">frameGeometry</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QRect</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-frameSize"><strong>frameSize</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-frameSize">frameSize</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QSize</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-geometry"><strong>geometry</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-geometry">geometry</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QRect</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-grab"><strong>grab</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-grab">grab</a>(self,&nbsp;/,&nbsp;rectangle:&nbsp;QRect&nbsp;=&nbsp;QRect(QPoint(0,&nbsp;0),&nbsp;QSize(-1,&nbsp;-1)))&nbsp;-&gt;&nbsp;QPixmap</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-grabGesture"><strong>grabGesture</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-grabGesture">grabGesture</a>(self,&nbsp;type:&nbsp;Qt.GestureType,&nbsp;/,&nbsp;flags:&nbsp;Qt.GestureFlag&nbsp;=&nbsp;Qt.GestureFlags())</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-grabKeyboard"><strong>grabKeyboard</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-grabKeyboard">grabKeyboard</a>(self,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-grabMouse"><strong>grabMouse</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-grabMouse">grabMouse</a>(self,&nbsp;/)<br>
+<a href="#AnalyticsWindow-grabMouse">grabMouse</a>(self,&nbsp;a0:&nbsp;QCursor&nbsp;|&nbsp;Qt.CursorShape,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-grabShortcut"><strong>grabShortcut</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-grabShortcut">grabShortcut</a>(self,&nbsp;key:&nbsp;QKeySequence&nbsp;|&nbsp;QKeySequence.StandardKey&nbsp;|&nbsp;str&nbsp;|&nbsp;None&nbsp;|&nbsp;int,&nbsp;/,&nbsp;context:&nbsp;Qt.ShortcutContext&nbsp;=&nbsp;Qt.WindowShortcut)&nbsp;-&gt;&nbsp;int</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-graphicsEffect"><strong>graphicsEffect</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-graphicsEffect">graphicsEffect</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QGraphicsEffect&nbsp;|&nbsp;None</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-graphicsProxyWidget"><strong>graphicsProxyWidget</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-graphicsProxyWidget">graphicsProxyWidget</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QGraphicsProxyWidget&nbsp;|&nbsp;None</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-hasFocus"><strong>hasFocus</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-hasFocus">hasFocus</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-hasHeightForWidth"><strong>hasHeightForWidth</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-hasHeightForWidth">hasHeightForWidth</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-hasMouseTracking"><strong>hasMouseTracking</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-hasMouseTracking">hasMouseTracking</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-hasTabletTracking"><strong>hasTabletTracking</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-hasTabletTracking">hasTabletTracking</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-height"><strong>height</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-height">height</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;int</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-heightForWidth"><strong>heightForWidth</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-heightForWidth">heightForWidth</a>(self,&nbsp;a0:&nbsp;int,&nbsp;/)&nbsp;-&gt;&nbsp;int</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-hide"><strong>hide</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-hide">hide</a>(self,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-hideEvent"><strong>hideEvent</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-hideEvent">hideEvent</a>(self,&nbsp;a0:&nbsp;QHideEvent&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-initPainter"><strong>initPainter</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-initPainter">initPainter</a>(self,&nbsp;painter:&nbsp;QPainter&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-inputMethodEvent"><strong>inputMethodEvent</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-inputMethodEvent">inputMethodEvent</a>(self,&nbsp;a0:&nbsp;QInputMethodEvent&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-inputMethodHints"><strong>inputMethodHints</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-inputMethodHints">inputMethodHints</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;Qt.InputMethodHint</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-inputMethodQuery"><strong>inputMethodQuery</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-inputMethodQuery">inputMethodQuery</a>(self,&nbsp;a0:&nbsp;Qt.InputMethodQuery,&nbsp;/)&nbsp;-&gt;&nbsp;Any</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-insertAction"><strong>insertAction</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-insertAction">insertAction</a>(self,&nbsp;before:&nbsp;QAction&nbsp;|&nbsp;None,&nbsp;action:&nbsp;QAction&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-insertActions"><strong>insertActions</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-insertActions">insertActions</a>(self,&nbsp;before:&nbsp;QAction&nbsp;|&nbsp;None,&nbsp;actions:&nbsp;Iterable[QAction],&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-isActiveWindow"><strong>isActiveWindow</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-isActiveWindow">isActiveWindow</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-isAncestorOf"><strong>isAncestorOf</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-isAncestorOf">isAncestorOf</a>(self,&nbsp;child:&nbsp;Self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-isEnabled"><strong>isEnabled</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-isEnabled">isEnabled</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-isEnabledTo"><strong>isEnabledTo</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-isEnabledTo">isEnabledTo</a>(self,&nbsp;a0:&nbsp;Self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-isFullScreen"><strong>isFullScreen</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-isFullScreen">isFullScreen</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-isHidden"><strong>isHidden</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-isHidden">isHidden</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-isLeftToRight"><strong>isLeftToRight</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-isLeftToRight">isLeftToRight</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-isMaximized"><strong>isMaximized</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-isMaximized">isMaximized</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-isMinimized"><strong>isMinimized</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-isMinimized">isMinimized</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-isModal"><strong>isModal</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-isModal">isModal</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-isRightToLeft"><strong>isRightToLeft</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-isRightToLeft">isRightToLeft</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-isVisible"><strong>isVisible</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-isVisible">isVisible</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-isVisibleTo"><strong>isVisibleTo</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-isVisibleTo">isVisibleTo</a>(self,&nbsp;a0:&nbsp;Self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-isWindow"><strong>isWindow</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-isWindow">isWindow</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-isWindowModified"><strong>isWindowModified</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-isWindowModified">isWindowModified</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-keyPressEvent"><strong>keyPressEvent</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-keyPressEvent">keyPressEvent</a>(self,&nbsp;a0:&nbsp;QKeyEvent&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-keyReleaseEvent"><strong>keyReleaseEvent</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-keyReleaseEvent">keyReleaseEvent</a>(self,&nbsp;a0:&nbsp;QKeyEvent&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-keyboardGrabber"><strong>keyboardGrabber</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-keyboardGrabber">keyboardGrabber</a>()&nbsp;-&gt;&nbsp;Self</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-layout"><strong>layout</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-layout">layout</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QLayout&nbsp;|&nbsp;None</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-layoutDirection"><strong>layoutDirection</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-layoutDirection">layoutDirection</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;Qt.LayoutDirection</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-leaveEvent"><strong>leaveEvent</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-leaveEvent">leaveEvent</a>(self,&nbsp;a0:&nbsp;QEvent&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-locale"><strong>locale</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-locale">locale</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QLocale</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-lower"><strong>lower</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-lower">lower</a>(self,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-mapFrom"><strong>mapFrom</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-mapFrom">mapFrom</a>(self,&nbsp;a0:&nbsp;Self,&nbsp;a1:&nbsp;QPoint,&nbsp;/)&nbsp;-&gt;&nbsp;QPoint<br>
+<a href="#AnalyticsWindow-mapFrom">mapFrom</a>(self,&nbsp;a0:&nbsp;Self,&nbsp;a1:&nbsp;QPointF,&nbsp;/)&nbsp;-&gt;&nbsp;QPointF</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-mapFromGlobal"><strong>mapFromGlobal</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-mapFromGlobal">mapFromGlobal</a>(self,&nbsp;a0:&nbsp;QPoint,&nbsp;/)&nbsp;-&gt;&nbsp;QPoint<br>
+<a href="#AnalyticsWindow-mapFromGlobal">mapFromGlobal</a>(self,&nbsp;a0:&nbsp;QPointF,&nbsp;/)&nbsp;-&gt;&nbsp;QPointF</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-mapFromParent"><strong>mapFromParent</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-mapFromParent">mapFromParent</a>(self,&nbsp;a0:&nbsp;QPoint,&nbsp;/)&nbsp;-&gt;&nbsp;QPoint<br>
+<a href="#AnalyticsWindow-mapFromParent">mapFromParent</a>(self,&nbsp;a0:&nbsp;QPointF,&nbsp;/)&nbsp;-&gt;&nbsp;QPointF</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-mapTo"><strong>mapTo</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-mapTo">mapTo</a>(self,&nbsp;a0:&nbsp;Self,&nbsp;a1:&nbsp;QPoint,&nbsp;/)&nbsp;-&gt;&nbsp;QPoint<br>
+<a href="#AnalyticsWindow-mapTo">mapTo</a>(self,&nbsp;a0:&nbsp;Self,&nbsp;a1:&nbsp;QPointF,&nbsp;/)&nbsp;-&gt;&nbsp;QPointF</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-mapToGlobal"><strong>mapToGlobal</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-mapToGlobal">mapToGlobal</a>(self,&nbsp;a0:&nbsp;QPoint,&nbsp;/)&nbsp;-&gt;&nbsp;QPoint<br>
+<a href="#AnalyticsWindow-mapToGlobal">mapToGlobal</a>(self,&nbsp;a0:&nbsp;QPointF,&nbsp;/)&nbsp;-&gt;&nbsp;QPointF</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-mapToParent"><strong>mapToParent</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-mapToParent">mapToParent</a>(self,&nbsp;a0:&nbsp;QPoint,&nbsp;/)&nbsp;-&gt;&nbsp;QPoint<br>
+<a href="#AnalyticsWindow-mapToParent">mapToParent</a>(self,&nbsp;a0:&nbsp;QPointF,&nbsp;/)&nbsp;-&gt;&nbsp;QPointF</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-mask"><strong>mask</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-mask">mask</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QRegion</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-maximumHeight"><strong>maximumHeight</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-maximumHeight">maximumHeight</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;int</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-maximumSize"><strong>maximumSize</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-maximumSize">maximumSize</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QSize</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-maximumWidth"><strong>maximumWidth</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-maximumWidth">maximumWidth</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;int</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-metric"><strong>metric</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-metric">metric</a>(self,&nbsp;a0:&nbsp;QPaintDevice.PaintDeviceMetric,&nbsp;/)&nbsp;-&gt;&nbsp;int</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-minimumHeight"><strong>minimumHeight</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-minimumHeight">minimumHeight</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;int</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-minimumSize"><strong>minimumSize</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-minimumSize">minimumSize</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QSize</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-minimumSizeHint"><strong>minimumSizeHint</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-minimumSizeHint">minimumSizeHint</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QSize</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-minimumWidth"><strong>minimumWidth</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-minimumWidth">minimumWidth</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;int</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-mouseDoubleClickEvent"><strong>mouseDoubleClickEvent</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-mouseDoubleClickEvent">mouseDoubleClickEvent</a>(self,&nbsp;a0:&nbsp;QMouseEvent&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-mouseGrabber"><strong>mouseGrabber</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-mouseGrabber">mouseGrabber</a>()&nbsp;-&gt;&nbsp;Self</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-mouseMoveEvent"><strong>mouseMoveEvent</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-mouseMoveEvent">mouseMoveEvent</a>(self,&nbsp;a0:&nbsp;QMouseEvent&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-mousePressEvent"><strong>mousePressEvent</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-mousePressEvent">mousePressEvent</a>(self,&nbsp;a0:&nbsp;QMouseEvent&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-mouseReleaseEvent"><strong>mouseReleaseEvent</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-mouseReleaseEvent">mouseReleaseEvent</a>(self,&nbsp;a0:&nbsp;QMouseEvent&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-move"><strong>move</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-move">move</a>(self,&nbsp;a0:&nbsp;QPoint,&nbsp;/)<br>
+<a href="#AnalyticsWindow-move">move</a>(self,&nbsp;ax:&nbsp;int,&nbsp;ay:&nbsp;int,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-moveEvent"><strong>moveEvent</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-moveEvent">moveEvent</a>(self,&nbsp;a0:&nbsp;QMoveEvent&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-nativeEvent"><strong>nativeEvent</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-nativeEvent">nativeEvent</a>(self,&nbsp;eventType:&nbsp;QByteArray&nbsp;|&nbsp;bytes&nbsp;|&nbsp;bytearray&nbsp;|&nbsp;memoryview,&nbsp;message:&nbsp;PyQt6.sip.voidptr&nbsp;|&nbsp;None,&nbsp;/)&nbsp;-&gt;&nbsp;(bool,&nbsp;PyQt6.sip.voidptr)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-nativeParentWidget"><strong>nativeParentWidget</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-nativeParentWidget">nativeParentWidget</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;Self</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-nextInFocusChain"><strong>nextInFocusChain</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-nextInFocusChain">nextInFocusChain</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;Self</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-normalGeometry"><strong>normalGeometry</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-normalGeometry">normalGeometry</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QRect</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-overrideWindowFlags"><strong>overrideWindowFlags</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-overrideWindowFlags">overrideWindowFlags</a>(self,&nbsp;type:&nbsp;Qt.WindowType,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-overrideWindowState"><strong>overrideWindowState</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-overrideWindowState">overrideWindowState</a>(self,&nbsp;state:&nbsp;Qt.WindowState,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-paintEngine"><strong>paintEngine</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-paintEngine">paintEngine</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QPaintEngine&nbsp;|&nbsp;None</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-paintEvent"><strong>paintEvent</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-paintEvent">paintEvent</a>(self,&nbsp;a0:&nbsp;QPaintEvent&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-palette"><strong>palette</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-palette">palette</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QPalette</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-parentWidget"><strong>parentWidget</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-parentWidget">parentWidget</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;Self</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-pos"><strong>pos</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-pos">pos</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QPoint</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-previousInFocusChain"><strong>previousInFocusChain</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-previousInFocusChain">previousInFocusChain</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;Self</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-raise_"><strong>raise_</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-raise_">raise_</a>(self,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-rect"><strong>rect</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-rect">rect</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QRect</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-releaseKeyboard"><strong>releaseKeyboard</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-releaseKeyboard">releaseKeyboard</a>(self,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-releaseMouse"><strong>releaseMouse</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-releaseMouse">releaseMouse</a>(self,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-releaseShortcut"><strong>releaseShortcut</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-releaseShortcut">releaseShortcut</a>(self,&nbsp;id:&nbsp;int,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-removeAction"><strong>removeAction</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-removeAction">removeAction</a>(self,&nbsp;action:&nbsp;QAction&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-render"><strong>render</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-render">render</a>(self,&nbsp;target:&nbsp;QPaintDevice&nbsp;|&nbsp;None,&nbsp;/,&nbsp;targetOffset:&nbsp;QPoint&nbsp;=&nbsp;QPoint(),&nbsp;sourceRegion:&nbsp;QRegion&nbsp;=&nbsp;QRegion(),&nbsp;flags:&nbsp;<a href="PyQt6.QtWidgets.html#QWidget">QWidget</a>.RenderFlag&nbsp;=&nbsp;<a href="PyQt6.QtWidgets.html#QWidget">QWidget</a>.RenderFlags(<a href="PyQt6.QtWidgets.html#QWidget">QWidget</a>.DrawWindowBackground|<a href="PyQt6.QtWidgets.html#QWidget">QWidget</a>.DrawChildren))<br>
+<a href="#AnalyticsWindow-render">render</a>(self,&nbsp;painter:&nbsp;QPainter&nbsp;|&nbsp;None,&nbsp;/,&nbsp;targetOffset:&nbsp;QPoint&nbsp;=&nbsp;QPoint(),&nbsp;sourceRegion:&nbsp;QRegion&nbsp;=&nbsp;QRegion(),&nbsp;flags:&nbsp;<a href="PyQt6.QtWidgets.html#QWidget">QWidget</a>.RenderFlag&nbsp;=&nbsp;<a href="PyQt6.QtWidgets.html#QWidget">QWidget</a>.RenderFlags(<a href="PyQt6.QtWidgets.html#QWidget">QWidget</a>.DrawWindowBackground|<a href="PyQt6.QtWidgets.html#QWidget">QWidget</a>.DrawChildren))</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-repaint"><strong>repaint</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-repaint">repaint</a>(self,&nbsp;/)<br>
+<a href="#AnalyticsWindow-repaint">repaint</a>(self,&nbsp;x:&nbsp;int,&nbsp;y:&nbsp;int,&nbsp;w:&nbsp;int,&nbsp;h:&nbsp;int,&nbsp;/)<br>
+<a href="#AnalyticsWindow-repaint">repaint</a>(self,&nbsp;a0:&nbsp;QRect,&nbsp;/)<br>
+<a href="#AnalyticsWindow-repaint">repaint</a>(self,&nbsp;a0:&nbsp;QRegion,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-resize"><strong>resize</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-resize">resize</a>(self,&nbsp;a0:&nbsp;QSize,&nbsp;/)<br>
+<a href="#AnalyticsWindow-resize">resize</a>(self,&nbsp;w:&nbsp;int,&nbsp;h:&nbsp;int,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-resizeEvent"><strong>resizeEvent</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-resizeEvent">resizeEvent</a>(self,&nbsp;a0:&nbsp;QResizeEvent&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-restoreGeometry"><strong>restoreGeometry</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-restoreGeometry">restoreGeometry</a>(self,&nbsp;geometry:&nbsp;QByteArray&nbsp;|&nbsp;bytes&nbsp;|&nbsp;bytearray&nbsp;|&nbsp;memoryview,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-saveGeometry"><strong>saveGeometry</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-saveGeometry">saveGeometry</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QByteArray</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-screen"><strong>screen</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-screen">screen</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QScreen&nbsp;|&nbsp;None</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-scroll"><strong>scroll</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-scroll">scroll</a>(self,&nbsp;dx:&nbsp;int,&nbsp;dy:&nbsp;int,&nbsp;/)<br>
+<a href="#AnalyticsWindow-scroll">scroll</a>(self,&nbsp;dx:&nbsp;int,&nbsp;dy:&nbsp;int,&nbsp;a2:&nbsp;QRect,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setAcceptDrops"><strong>setAcceptDrops</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setAcceptDrops">setAcceptDrops</a>(self,&nbsp;on:&nbsp;bool,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setAccessibleDescription"><strong>setAccessibleDescription</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setAccessibleDescription">setAccessibleDescription</a>(self,&nbsp;description:&nbsp;str&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setAccessibleIdentifier"><strong>setAccessibleIdentifier</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setAccessibleIdentifier">setAccessibleIdentifier</a>(self,&nbsp;identifier:&nbsp;str&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setAccessibleName"><strong>setAccessibleName</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setAccessibleName">setAccessibleName</a>(self,&nbsp;name:&nbsp;str&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setAttribute"><strong>setAttribute</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setAttribute">setAttribute</a>(self,&nbsp;attribute:&nbsp;Qt.WidgetAttribute,&nbsp;/,&nbsp;on:&nbsp;bool&nbsp;=&nbsp;True)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setAutoFillBackground"><strong>setAutoFillBackground</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setAutoFillBackground">setAutoFillBackground</a>(self,&nbsp;enabled:&nbsp;bool,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setBackgroundRole"><strong>setBackgroundRole</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setBackgroundRole">setBackgroundRole</a>(self,&nbsp;a0:&nbsp;QPalette.ColorRole,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setBaseSize"><strong>setBaseSize</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setBaseSize">setBaseSize</a>(self,&nbsp;basew:&nbsp;int,&nbsp;baseh:&nbsp;int,&nbsp;/)<br>
+<a href="#AnalyticsWindow-setBaseSize">setBaseSize</a>(self,&nbsp;s:&nbsp;QSize,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setContentsMargins"><strong>setContentsMargins</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setContentsMargins">setContentsMargins</a>(self,&nbsp;left:&nbsp;int,&nbsp;top:&nbsp;int,&nbsp;right:&nbsp;int,&nbsp;bottom:&nbsp;int,&nbsp;/)<br>
+<a href="#AnalyticsWindow-setContentsMargins">setContentsMargins</a>(self,&nbsp;margins:&nbsp;QMargins,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setContextMenuPolicy"><strong>setContextMenuPolicy</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setContextMenuPolicy">setContextMenuPolicy</a>(self,&nbsp;policy:&nbsp;Qt.ContextMenuPolicy,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setCursor"><strong>setCursor</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setCursor">setCursor</a>(self,&nbsp;a0:&nbsp;QCursor&nbsp;|&nbsp;Qt.CursorShape,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setDisabled"><strong>setDisabled</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setDisabled">setDisabled</a>(self,&nbsp;a0:&nbsp;bool,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setEnabled"><strong>setEnabled</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setEnabled">setEnabled</a>(self,&nbsp;a0:&nbsp;bool,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setFixedHeight"><strong>setFixedHeight</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setFixedHeight">setFixedHeight</a>(self,&nbsp;h:&nbsp;int,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setFixedSize"><strong>setFixedSize</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setFixedSize">setFixedSize</a>(self,&nbsp;a0:&nbsp;QSize,&nbsp;/)<br>
+<a href="#AnalyticsWindow-setFixedSize">setFixedSize</a>(self,&nbsp;w:&nbsp;int,&nbsp;h:&nbsp;int,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setFixedWidth"><strong>setFixedWidth</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setFixedWidth">setFixedWidth</a>(self,&nbsp;w:&nbsp;int,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setFocus"><strong>setFocus</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setFocus">setFocus</a>(self,&nbsp;/)<br>
+<a href="#AnalyticsWindow-setFocus">setFocus</a>(self,&nbsp;reason:&nbsp;Qt.FocusReason,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setFocusPolicy"><strong>setFocusPolicy</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setFocusPolicy">setFocusPolicy</a>(self,&nbsp;policy:&nbsp;Qt.FocusPolicy,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setFocusProxy"><strong>setFocusProxy</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setFocusProxy">setFocusProxy</a>(self,&nbsp;a0:&nbsp;Self,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setFont"><strong>setFont</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setFont">setFont</a>(self,&nbsp;a0:&nbsp;QFont,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setForegroundRole"><strong>setForegroundRole</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setForegroundRole">setForegroundRole</a>(self,&nbsp;a0:&nbsp;QPalette.ColorRole,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setGeometry"><strong>setGeometry</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setGeometry">setGeometry</a>(self,&nbsp;a0:&nbsp;QRect,&nbsp;/)<br>
+<a href="#AnalyticsWindow-setGeometry">setGeometry</a>(self,&nbsp;ax:&nbsp;int,&nbsp;ay:&nbsp;int,&nbsp;aw:&nbsp;int,&nbsp;ah:&nbsp;int,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setGraphicsEffect"><strong>setGraphicsEffect</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setGraphicsEffect">setGraphicsEffect</a>(self,&nbsp;effect:&nbsp;QGraphicsEffect&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setHidden"><strong>setHidden</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setHidden">setHidden</a>(self,&nbsp;hidden:&nbsp;bool,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setInputMethodHints"><strong>setInputMethodHints</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setInputMethodHints">setInputMethodHints</a>(self,&nbsp;hints:&nbsp;Qt.InputMethodHint,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setLayout"><strong>setLayout</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setLayout">setLayout</a>(self,&nbsp;a0:&nbsp;QLayout&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setLayoutDirection"><strong>setLayoutDirection</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setLayoutDirection">setLayoutDirection</a>(self,&nbsp;direction:&nbsp;Qt.LayoutDirection,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setLocale"><strong>setLocale</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setLocale">setLocale</a>(self,&nbsp;locale:&nbsp;QLocale,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setMask"><strong>setMask</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setMask">setMask</a>(self,&nbsp;a0:&nbsp;QBitmap,&nbsp;/)<br>
+<a href="#AnalyticsWindow-setMask">setMask</a>(self,&nbsp;a0:&nbsp;QRegion,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setMaximumHeight"><strong>setMaximumHeight</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setMaximumHeight">setMaximumHeight</a>(self,&nbsp;maxh:&nbsp;int,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setMaximumSize"><strong>setMaximumSize</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setMaximumSize">setMaximumSize</a>(self,&nbsp;maxw:&nbsp;int,&nbsp;maxh:&nbsp;int,&nbsp;/)<br>
+<a href="#AnalyticsWindow-setMaximumSize">setMaximumSize</a>(self,&nbsp;s:&nbsp;QSize,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setMaximumWidth"><strong>setMaximumWidth</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setMaximumWidth">setMaximumWidth</a>(self,&nbsp;maxw:&nbsp;int,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setMinimumHeight"><strong>setMinimumHeight</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setMinimumHeight">setMinimumHeight</a>(self,&nbsp;minh:&nbsp;int,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setMinimumSize"><strong>setMinimumSize</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setMinimumSize">setMinimumSize</a>(self,&nbsp;minw:&nbsp;int,&nbsp;minh:&nbsp;int,&nbsp;/)<br>
+<a href="#AnalyticsWindow-setMinimumSize">setMinimumSize</a>(self,&nbsp;s:&nbsp;QSize,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setMinimumWidth"><strong>setMinimumWidth</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setMinimumWidth">setMinimumWidth</a>(self,&nbsp;minw:&nbsp;int,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setMouseTracking"><strong>setMouseTracking</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setMouseTracking">setMouseTracking</a>(self,&nbsp;enable:&nbsp;bool,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setPalette"><strong>setPalette</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setPalette">setPalette</a>(self,&nbsp;a0:&nbsp;QPalette,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setParent"><strong>setParent</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setParent">setParent</a>(self,&nbsp;parent:&nbsp;Self,&nbsp;/)<br>
+<a href="#AnalyticsWindow-setParent">setParent</a>(self,&nbsp;parent:&nbsp;Self,&nbsp;f:&nbsp;Qt.WindowType,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setScreen"><strong>setScreen</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setScreen">setScreen</a>(self,&nbsp;a0:&nbsp;QScreen&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setShortcutAutoRepeat"><strong>setShortcutAutoRepeat</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setShortcutAutoRepeat">setShortcutAutoRepeat</a>(self,&nbsp;id:&nbsp;int,&nbsp;/,&nbsp;enabled:&nbsp;bool&nbsp;=&nbsp;True)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setShortcutEnabled"><strong>setShortcutEnabled</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setShortcutEnabled">setShortcutEnabled</a>(self,&nbsp;id:&nbsp;int,&nbsp;/,&nbsp;enabled:&nbsp;bool&nbsp;=&nbsp;True)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setSizeIncrement"><strong>setSizeIncrement</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setSizeIncrement">setSizeIncrement</a>(self,&nbsp;w:&nbsp;int,&nbsp;h:&nbsp;int,&nbsp;/)<br>
+<a href="#AnalyticsWindow-setSizeIncrement">setSizeIncrement</a>(self,&nbsp;s:&nbsp;QSize,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setSizePolicy"><strong>setSizePolicy</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setSizePolicy">setSizePolicy</a>(self,&nbsp;a0:&nbsp;QSizePolicy,&nbsp;/)<br>
+<a href="#AnalyticsWindow-setSizePolicy">setSizePolicy</a>(self,&nbsp;hor:&nbsp;QSizePolicy.Policy,&nbsp;ver:&nbsp;QSizePolicy.Policy,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setStatusTip"><strong>setStatusTip</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setStatusTip">setStatusTip</a>(self,&nbsp;a0:&nbsp;str&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setStyle"><strong>setStyle</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setStyle">setStyle</a>(self,&nbsp;a0:&nbsp;QStyle&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setStyleSheet"><strong>setStyleSheet</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setStyleSheet">setStyleSheet</a>(self,&nbsp;styleSheet:&nbsp;str&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setTabOrder"><strong>setTabOrder</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setTabOrder">setTabOrder</a>(a0:&nbsp;Self,&nbsp;a1:&nbsp;Self,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setTabletTracking"><strong>setTabletTracking</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setTabletTracking">setTabletTracking</a>(self,&nbsp;enable:&nbsp;bool,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setToolTip"><strong>setToolTip</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setToolTip">setToolTip</a>(self,&nbsp;a0:&nbsp;str&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setToolTipDuration"><strong>setToolTipDuration</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setToolTipDuration">setToolTipDuration</a>(self,&nbsp;msec:&nbsp;int,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setUpdatesEnabled"><strong>setUpdatesEnabled</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setUpdatesEnabled">setUpdatesEnabled</a>(self,&nbsp;enable:&nbsp;bool,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setVisible"><strong>setVisible</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setVisible">setVisible</a>(self,&nbsp;visible:&nbsp;bool,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setWhatsThis"><strong>setWhatsThis</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setWhatsThis">setWhatsThis</a>(self,&nbsp;a0:&nbsp;str&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setWindowFilePath"><strong>setWindowFilePath</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setWindowFilePath">setWindowFilePath</a>(self,&nbsp;filePath:&nbsp;str&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setWindowFlag"><strong>setWindowFlag</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setWindowFlag">setWindowFlag</a>(self,&nbsp;a0:&nbsp;Qt.WindowType,&nbsp;/,&nbsp;on:&nbsp;bool&nbsp;=&nbsp;True)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setWindowFlags"><strong>setWindowFlags</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setWindowFlags">setWindowFlags</a>(self,&nbsp;type:&nbsp;Qt.WindowType,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setWindowIcon"><strong>setWindowIcon</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setWindowIcon">setWindowIcon</a>(self,&nbsp;icon:&nbsp;QIcon,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setWindowIconText"><strong>setWindowIconText</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setWindowIconText">setWindowIconText</a>(self,&nbsp;a0:&nbsp;str&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setWindowModality"><strong>setWindowModality</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setWindowModality">setWindowModality</a>(self,&nbsp;windowModality:&nbsp;Qt.WindowModality,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setWindowModified"><strong>setWindowModified</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setWindowModified">setWindowModified</a>(self,&nbsp;a0:&nbsp;bool,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setWindowOpacity"><strong>setWindowOpacity</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setWindowOpacity">setWindowOpacity</a>(self,&nbsp;level:&nbsp;float,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setWindowRole"><strong>setWindowRole</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setWindowRole">setWindowRole</a>(self,&nbsp;a0:&nbsp;str&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setWindowState"><strong>setWindowState</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setWindowState">setWindowState</a>(self,&nbsp;state:&nbsp;Qt.WindowState,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setWindowTitle"><strong>setWindowTitle</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setWindowTitle">setWindowTitle</a>(self,&nbsp;a0:&nbsp;str&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-sharedPainter"><strong>sharedPainter</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-sharedPainter">sharedPainter</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QPainter&nbsp;|&nbsp;None</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-show"><strong>show</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-show">show</a>(self,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-showEvent"><strong>showEvent</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-showEvent">showEvent</a>(self,&nbsp;a0:&nbsp;QShowEvent&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-showFullScreen"><strong>showFullScreen</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-showFullScreen">showFullScreen</a>(self,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-showMaximized"><strong>showMaximized</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-showMaximized">showMaximized</a>(self,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-showMinimized"><strong>showMinimized</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-showMinimized">showMinimized</a>(self,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-showNormal"><strong>showNormal</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-showNormal">showNormal</a>(self,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-size"><strong>size</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-size">size</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QSize</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-sizeHint"><strong>sizeHint</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-sizeHint">sizeHint</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QSize</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-sizeIncrement"><strong>sizeIncrement</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-sizeIncrement">sizeIncrement</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QSize</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-sizePolicy"><strong>sizePolicy</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-sizePolicy">sizePolicy</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QSizePolicy</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-stackUnder"><strong>stackUnder</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-stackUnder">stackUnder</a>(self,&nbsp;a0:&nbsp;Self,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-statusTip"><strong>statusTip</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-statusTip">statusTip</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;str</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-style"><strong>style</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-style">style</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QStyle&nbsp;|&nbsp;None</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-styleSheet"><strong>styleSheet</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-styleSheet">styleSheet</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;str</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-tabletEvent"><strong>tabletEvent</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-tabletEvent">tabletEvent</a>(self,&nbsp;a0:&nbsp;QTabletEvent&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-testAttribute"><strong>testAttribute</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-testAttribute">testAttribute</a>(self,&nbsp;attribute:&nbsp;Qt.WidgetAttribute,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-toolTip"><strong>toolTip</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-toolTip">toolTip</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;str</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-toolTipDuration"><strong>toolTipDuration</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-toolTipDuration">toolTipDuration</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;int</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-underMouse"><strong>underMouse</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-underMouse">underMouse</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-ungrabGesture"><strong>ungrabGesture</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-ungrabGesture">ungrabGesture</a>(self,&nbsp;type:&nbsp;Qt.GestureType,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-unsetCursor"><strong>unsetCursor</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-unsetCursor">unsetCursor</a>(self,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-unsetLayoutDirection"><strong>unsetLayoutDirection</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-unsetLayoutDirection">unsetLayoutDirection</a>(self,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-unsetLocale"><strong>unsetLocale</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-unsetLocale">unsetLocale</a>(self,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-update"><strong>update</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-update">update</a>(self,&nbsp;/)<br>
+<a href="#AnalyticsWindow-update">update</a>(self,&nbsp;a0:&nbsp;QRect,&nbsp;/)<br>
+<a href="#AnalyticsWindow-update">update</a>(self,&nbsp;a0:&nbsp;QRegion,&nbsp;/)<br>
+<a href="#AnalyticsWindow-update">update</a>(self,&nbsp;ax:&nbsp;int,&nbsp;ay:&nbsp;int,&nbsp;aw:&nbsp;int,&nbsp;ah:&nbsp;int,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-updateGeometry"><strong>updateGeometry</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-updateGeometry">updateGeometry</a>(self,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-updateMicroFocus"><strong>updateMicroFocus</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-updateMicroFocus">updateMicroFocus</a>(self,&nbsp;/,&nbsp;query:&nbsp;Qt.InputMethodQuery&nbsp;=&nbsp;Qt.ImQueryAll)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-updatesEnabled"><strong>updatesEnabled</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-updatesEnabled">updatesEnabled</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-visibleRegion"><strong>visibleRegion</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-visibleRegion">visibleRegion</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QRegion</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-whatsThis"><strong>whatsThis</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-whatsThis">whatsThis</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;str</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-wheelEvent"><strong>wheelEvent</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-wheelEvent">wheelEvent</a>(self,&nbsp;a0:&nbsp;QWheelEvent&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-width"><strong>width</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-width">width</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;int</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-winId"><strong>winId</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-winId">winId</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;PyQt6.sip.voidptr</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-window"><strong>window</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-window">window</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;Self</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-windowFilePath"><strong>windowFilePath</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-windowFilePath">windowFilePath</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;str</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-windowFlags"><strong>windowFlags</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-windowFlags">windowFlags</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;Qt.WindowType</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-windowHandle"><strong>windowHandle</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-windowHandle">windowHandle</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QWindow&nbsp;|&nbsp;None</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-windowIcon"><strong>windowIcon</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-windowIcon">windowIcon</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QIcon</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-windowIconText"><strong>windowIconText</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-windowIconText">windowIconText</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;str</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-windowModality"><strong>windowModality</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-windowModality">windowModality</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;Qt.WindowModality</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-windowOpacity"><strong>windowOpacity</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-windowOpacity">windowOpacity</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;float</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-windowRole"><strong>windowRole</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-windowRole">windowRole</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;str</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-windowState"><strong>windowState</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-windowState">windowState</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;Qt.WindowState</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-windowTitle"><strong>windowTitle</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-windowTitle">windowTitle</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;str</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-windowType"><strong>windowType</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-windowType">windowType</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;Qt.WindowType</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-x"><strong>x</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-x">x</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;int</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-y"><strong>y</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-y">y</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;int</span></dd></dl>
+
+<hr>
+Data and other attributes inherited from <a href="PyQt6.QtWidgets.html#QWidget">PyQt6.QtWidgets.QWidget</a>:<br>
+<dl><dt><strong>RenderFlag</strong> = &lt;flag 'RenderFlag'&gt;</dl>
+
+<hr>
+Methods inherited from <a href="PyQt6.QtCore.html#QObject">PyQt6.QtCore.QObject</a>:<br>
+<strong>destroyed</strong> = &lt;unbound PYQT_SIGNAL destroyed(QObject*)&gt;
+<strong>objectNameChanged</strong> = &lt;unbound PYQT_SIGNAL objectNameChanged(QString)&gt;
+<hr>
+Static methods inherited from <a href="PyQt6.QtCore.html#QObject">PyQt6.QtCore.QObject</a>:<br>
+<dl><dt><a name="AnalyticsWindow-__getattr__"><strong>__getattr__</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-__getattr__">__getattr__</a>(self,&nbsp;name:&nbsp;str&nbsp;|&nbsp;None,&nbsp;/)&nbsp;-&gt;&nbsp;Any</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-blockSignals"><strong>blockSignals</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-blockSignals">blockSignals</a>(self,&nbsp;b:&nbsp;bool,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-childEvent"><strong>childEvent</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-childEvent">childEvent</a>(self,&nbsp;a0:&nbsp;QChildEvent&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-children"><strong>children</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-children">children</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;list[QObject]</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-connectNotify"><strong>connectNotify</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-connectNotify">connectNotify</a>(self,&nbsp;signal:&nbsp;QMetaMethod,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-customEvent"><strong>customEvent</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-customEvent">customEvent</a>(self,&nbsp;a0:&nbsp;QEvent&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-deleteLater"><strong>deleteLater</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-deleteLater">deleteLater</a>(self,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-disconnect"><strong>disconnect</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-disconnect">disconnect</a>(a0:&nbsp;QMetaObject.Connection,&nbsp;/)&nbsp;-&gt;&nbsp;bool<br>
+<a href="#AnalyticsWindow-disconnect">disconnect</a>(self,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-disconnectNotify"><strong>disconnectNotify</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-disconnectNotify">disconnectNotify</a>(self,&nbsp;signal:&nbsp;QMetaMethod,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-dumpObjectInfo"><strong>dumpObjectInfo</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-dumpObjectInfo">dumpObjectInfo</a>(self,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-dumpObjectTree"><strong>dumpObjectTree</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-dumpObjectTree">dumpObjectTree</a>(self,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-dynamicPropertyNames"><strong>dynamicPropertyNames</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-dynamicPropertyNames">dynamicPropertyNames</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;list[QByteArray]</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-eventFilter"><strong>eventFilter</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-eventFilter">eventFilter</a>(self,&nbsp;a0:&nbsp;Self,&nbsp;a1:&nbsp;QEvent&nbsp;|&nbsp;None,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-findChild"><strong>findChild</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-findChild">findChild</a>(self,&nbsp;type:&nbsp;type[_QObjectT],&nbsp;/,&nbsp;name:&nbsp;str&nbsp;|&nbsp;None&nbsp;=&nbsp;'',&nbsp;options:&nbsp;Qt.FindChildOption&nbsp;=&nbsp;Qt.FindChildrenRecursively)&nbsp;-&gt;&nbsp;_QObjectT&nbsp;|&nbsp;None<br>
+<a href="#AnalyticsWindow-findChild">findChild</a>(self,&nbsp;types:&nbsp;tuple[type[_QObjectT],&nbsp;...],&nbsp;/,&nbsp;name:&nbsp;str&nbsp;|&nbsp;None&nbsp;=&nbsp;'',&nbsp;options:&nbsp;Qt.FindChildOption&nbsp;=&nbsp;Qt.FindChildrenRecursively)&nbsp;-&gt;&nbsp;_QObjectT&nbsp;|&nbsp;None</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-findChildren"><strong>findChildren</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-findChildren">findChildren</a>(self,&nbsp;type:&nbsp;type[_QObjectT],&nbsp;/,&nbsp;name:&nbsp;str&nbsp;|&nbsp;None&nbsp;=&nbsp;'',&nbsp;options:&nbsp;Qt.FindChildOption&nbsp;=&nbsp;Qt.FindChildrenRecursively)&nbsp;-&gt;&nbsp;list[_QObjectT]<br>
+<a href="#AnalyticsWindow-findChildren">findChildren</a>(self,&nbsp;types:&nbsp;tuple[type[_QObjectT],&nbsp;...],&nbsp;/,&nbsp;name:&nbsp;str&nbsp;|&nbsp;None&nbsp;=&nbsp;'',&nbsp;options:&nbsp;Qt.FindChildOption&nbsp;=&nbsp;Qt.FindChildrenRecursively)&nbsp;-&gt;&nbsp;list[_QObjectT]<br>
+<a href="#AnalyticsWindow-findChildren">findChildren</a>(self,&nbsp;type:&nbsp;type[_QObjectT],&nbsp;re:&nbsp;QRegularExpression,&nbsp;/,&nbsp;options:&nbsp;Qt.FindChildOption&nbsp;=&nbsp;Qt.FindChildrenRecursively)&nbsp;-&gt;&nbsp;list[_QObjectT]<br>
+<a href="#AnalyticsWindow-findChildren">findChildren</a>(self,&nbsp;types:&nbsp;tuple[type[_QObjectT],&nbsp;...],&nbsp;re:&nbsp;QRegularExpression,&nbsp;/,&nbsp;options:&nbsp;Qt.FindChildOption&nbsp;=&nbsp;Qt.FindChildrenRecursively)&nbsp;-&gt;&nbsp;list[_QObjectT]</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-inherits"><strong>inherits</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-inherits">inherits</a>(self,&nbsp;classname:&nbsp;str&nbsp;|&nbsp;None,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-installEventFilter"><strong>installEventFilter</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-installEventFilter">installEventFilter</a>(self,&nbsp;a0:&nbsp;Self,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-isQmlExposed"><strong>isQmlExposed</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-isQmlExposed">isQmlExposed</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-isQuickItemType"><strong>isQuickItemType</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-isQuickItemType">isQuickItemType</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-isSignalConnected"><strong>isSignalConnected</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-isSignalConnected">isSignalConnected</a>(self,&nbsp;signal:&nbsp;QMetaMethod,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-isWidgetType"><strong>isWidgetType</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-isWidgetType">isWidgetType</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-isWindowType"><strong>isWindowType</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-isWindowType">isWindowType</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-killTimer"><strong>killTimer</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-killTimer">killTimer</a>(self,&nbsp;id:&nbsp;int,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-metaObject"><strong>metaObject</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-metaObject">metaObject</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QMetaObject&nbsp;|&nbsp;None</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-moveToThread"><strong>moveToThread</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-moveToThread">moveToThread</a>(self,&nbsp;thread:&nbsp;QThread&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-objectName"><strong>objectName</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-objectName">objectName</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;str</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-parent"><strong>parent</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-parent">parent</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;Self</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-property"><strong>property</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-property">property</a>(self,&nbsp;name:&nbsp;str&nbsp;|&nbsp;None,&nbsp;/)&nbsp;-&gt;&nbsp;Any</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-pyqtConfigure"><strong>pyqtConfigure</strong></a>(...)</dt><dd><span class="code">QObject.<a href="#AnalyticsWindow-pyqtConfigure">pyqtConfigure</a>(...)<br>
+&nbsp;<br>
+Each&nbsp;keyword&nbsp;argument&nbsp;is&nbsp;either&nbsp;the&nbsp;name&nbsp;of&nbsp;a&nbsp;Qt&nbsp;property&nbsp;or&nbsp;a&nbsp;Qt&nbsp;signal.<br>
+For&nbsp;properties&nbsp;the&nbsp;property&nbsp;is&nbsp;set&nbsp;to&nbsp;the&nbsp;given&nbsp;value&nbsp;which&nbsp;should&nbsp;be&nbsp;of&nbsp;an<br>
+appropriate&nbsp;type.<br>
+For&nbsp;signals&nbsp;the&nbsp;signal&nbsp;is&nbsp;connected&nbsp;to&nbsp;the&nbsp;given&nbsp;value&nbsp;which&nbsp;should&nbsp;be&nbsp;a<br>
+callable.</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-receivers"><strong>receivers</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-receivers">receivers</a>(self,&nbsp;signal:&nbsp;PYQT_SIGNAL,&nbsp;/)&nbsp;-&gt;&nbsp;int</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-removeEventFilter"><strong>removeEventFilter</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-removeEventFilter">removeEventFilter</a>(self,&nbsp;a0:&nbsp;Self,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-sender"><strong>sender</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-sender">sender</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;Self</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-senderSignalIndex"><strong>senderSignalIndex</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-senderSignalIndex">senderSignalIndex</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;int</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setObjectName"><strong>setObjectName</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setObjectName">setObjectName</a>(self,&nbsp;name:&nbsp;QByteArray&nbsp;|&nbsp;bytes&nbsp;|&nbsp;bytearray&nbsp;|&nbsp;memoryview&nbsp;|&nbsp;str&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-setProperty"><strong>setProperty</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-setProperty">setProperty</a>(self,&nbsp;name:&nbsp;str&nbsp;|&nbsp;None,&nbsp;value:&nbsp;Any,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-signalsBlocked"><strong>signalsBlocked</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-signalsBlocked">signalsBlocked</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-startTimer"><strong>startTimer</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-startTimer">startTimer</a>(self,&nbsp;interval:&nbsp;int,&nbsp;/,&nbsp;timerType:&nbsp;Qt.TimerType&nbsp;=&nbsp;Qt.CoarseTimer)&nbsp;-&gt;&nbsp;int</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-thread"><strong>thread</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-thread">thread</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;QThread&nbsp;|&nbsp;None</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-timerEvent"><strong>timerEvent</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-timerEvent">timerEvent</a>(self,&nbsp;a0:&nbsp;QTimerEvent&nbsp;|&nbsp;None,&nbsp;/)</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-tr"><strong>tr</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-tr">tr</a>(sourceText:&nbsp;str&nbsp;|&nbsp;None,&nbsp;/,&nbsp;disambiguation:&nbsp;str&nbsp;|&nbsp;None&nbsp;=&nbsp;None,&nbsp;n:&nbsp;int&nbsp;=&nbsp;-1)&nbsp;-&gt;&nbsp;str</span></dd></dl>
+
+<hr>
+Data descriptors inherited from <a href="PyQt6.QtCore.html#QObject">PyQt6.QtCore.QObject</a>:<br>
+<dl><dt><strong>__weakref__</strong></dt>
+<dd><span class="code">list&nbsp;of&nbsp;weak&nbsp;references&nbsp;to&nbsp;the&nbsp;object</span></dd>
+</dl>
+<hr>
+Data and other attributes inherited from <a href="PyQt6.QtCore.html#QObject">PyQt6.QtCore.QObject</a>:<br>
+<dl><dt><strong>staticMetaObject</strong> = &lt;PyQt6.QtCore.QMetaObject object&gt;</dl>
+
+<hr>
+Static methods inherited from <a href="PyQt6.QtGui.html#QPaintDevice">PyQt6.QtGui.QPaintDevice</a>:<br>
+<dl><dt><a name="AnalyticsWindow-colorCount"><strong>colorCount</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-colorCount">colorCount</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;int</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-depth"><strong>depth</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-depth">depth</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;int</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-devicePixelRatio"><strong>devicePixelRatio</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-devicePixelRatio">devicePixelRatio</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;float</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-devicePixelRatioF"><strong>devicePixelRatioF</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-devicePixelRatioF">devicePixelRatioF</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;float</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-devicePixelRatioFScale"><strong>devicePixelRatioFScale</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-devicePixelRatioFScale">devicePixelRatioFScale</a>()&nbsp;-&gt;&nbsp;float</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-heightMM"><strong>heightMM</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-heightMM">heightMM</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;int</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-logicalDpiX"><strong>logicalDpiX</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-logicalDpiX">logicalDpiX</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;int</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-logicalDpiY"><strong>logicalDpiY</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-logicalDpiY">logicalDpiY</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;int</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-paintingActive"><strong>paintingActive</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-paintingActive">paintingActive</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;bool</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-physicalDpiX"><strong>physicalDpiX</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-physicalDpiX">physicalDpiX</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;int</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-physicalDpiY"><strong>physicalDpiY</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-physicalDpiY">physicalDpiY</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;int</span></dd></dl>
+
+<dl><dt><a name="AnalyticsWindow-widthMM"><strong>widthMM</strong></a>(...)</dt><dd><span class="code"><a href="#AnalyticsWindow-widthMM">widthMM</a>(self,&nbsp;/)&nbsp;-&gt;&nbsp;int</span></dd></dl>
+
+<hr>
+Data and other attributes inherited from <a href="PyQt6.QtGui.html#QPaintDevice">PyQt6.QtGui.QPaintDevice</a>:<br>
+<dl><dt><strong>PaintDeviceMetric</strong> = &lt;enum 'PaintDeviceMetric'&gt;</dl>
+
+<hr>
+Static methods inherited from <a href="PyQt6.sip.html#simplewrapper">PyQt6.sip.simplewrapper</a>:<br>
+<dl><dt><a name="AnalyticsWindow-__new__"><strong>__new__</strong></a>(*args, **kwargs)<span class="grey"><span class="heading-text"> class method of <a href="PyQt6.sip.html#simplewrapper">PyQt6.sip.simplewrapper</a></span></span></dt><dd><span class="code">Create&nbsp;and&nbsp;return&nbsp;a&nbsp;new&nbsp;object.&nbsp;&nbsp;See&nbsp;help(type)&nbsp;for&nbsp;accurate&nbsp;signature.</span></dd></dl>
+
+<hr>
+Data descriptors inherited from <a href="PyQt6.sip.html#simplewrapper">PyQt6.sip.simplewrapper</a>:<br>
+<dl><dt><strong>__dict__</strong></dt>
+</dl>
+</td></tr></table></td></tr></table><p>
+<table class="section">
+<tr class="decor data-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Data</strong></td></tr>
+
+<tr><td class="decor data-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><strong>CATEGORY_COLORS</strong> = {&lt;AppCategory.DISTRACTING: 'distracting'&gt;: '#E57373', &lt;AppCategory.NEUTRAL: 'neutral'&gt;: '#90A4AE', &lt;AppCategory.PRODUCTIVE: 'productive'&gt;: '#4CAF50'}<br>
+<strong>CATEGORY_LABELS</strong> = {&lt;AppCategory.DISTRACTING: 'distracting'&gt;: 'Отвлечения', &lt;AppCategory.NEUTRAL: 'neutral'&gt;: 'Нейтрально', &lt;AppCategory.PRODUCTIVE: 'productive'&gt;: 'Фокус'}<br>
+<strong>Callable</strong> = typing.Callable<br>
+<strong>Dict</strong> = typing.Dict<br>
+<strong>List</strong> = typing.List<br>
+<strong>SECONDS_PER_MINUTE</strong> = 60.0<br>
+<strong>Tuple</strong> = typing.Tuple<br>
+<strong>WINDOW_HEIGHT_PX</strong> = 460<br>
+<strong>WINDOW_WIDTH_PX</strong> = 860<br>
+<strong>__annotations__</strong> = {'CATEGORY_COLORS': typing.Dict[domain.models.AppCategory, str], 'CATEGORY_LABELS': typing.Dict[domain.models.AppCategory, str]}</td></tr></table>
+</body></html>

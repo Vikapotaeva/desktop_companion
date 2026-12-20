@@ -57,6 +57,7 @@ def load_database_config() -> DatabaseConfig:
 
 
 def configure_logging() -> None:
+    """Настроить вывод журнала приложения."""
     logging.basicConfig(
         level=logging.INFO,
         format="%(asctime)s [%(levelname)s] %(name)s: %(message)s",
@@ -64,6 +65,7 @@ def configure_logging() -> None:
 
 
 def main() -> int:
+    """Создать компоненты и запустить цикл Qt."""
     load_local_env()
     configure_logging()
 
@@ -98,6 +100,7 @@ def main() -> int:
         summary_provider=facade.get_today_summary)
 
     def shutdown() -> None:
+        """Остановить мониторинг и закрыть приложение."""
         tray.hide()
         overlay.close()
         facade.stop()

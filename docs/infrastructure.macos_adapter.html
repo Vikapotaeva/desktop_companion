@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Python: module infrastructure.macos_adapter</title>
+</head><body>
+
+<table class="heading">
+<tr class="heading-text decor">
+<td class="title">&nbsp;<br><strong class="title"><a href="infrastructure.html" class="white">infrastructure</a>.macos_adapter</strong></td>
+<td class="extra"><a href=".">index</a><br><a href="file:/Users/yarabaevaangelina/project/desktop_companion/infrastructure/macos_adapter.py">/Users/yarabaevaangelina/project/desktop_companion/infrastructure/macos_adapter.py</a></td></tr></table>
+    <p></p>
+<p>
+<table class="section">
+<tr class="decor pkg-content-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Modules</strong></td></tr>
+
+<tr><td class="decor pkg-content-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><table><tr><td class="multicolumn"><a href="Quartz.html">Quartz</a><br>
+</td><td class="multicolumn"><a href="logging.html">logging</a><br>
+</td><td class="multicolumn"><a href="subprocess.html">subprocess</a><br>
+</td><td class="multicolumn"></td></tr></table></td></tr></table><p>
+<table class="section">
+<tr class="decor index-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Classes</strong></td></tr>
+
+<tr><td class="decor index-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><dl>
+<dt class="heading-text"><a href="domain.interfaces.html#ISystemMonitor">domain.interfaces.ISystemMonitor</a>(<a href="abc.html#ABC">abc.ABC</a>)
+</dt><dd>
+<dl>
+<dt class="heading-text"><a href="infrastructure.macos_adapter.html#MacOSSystemAdapter">MacOSSystemAdapter</a>
+</dt></dl>
+</dd>
+</dl>
+ <p>
+<table class="section">
+<tr class="decor title-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><a name="MacOSSystemAdapter">class <strong>MacOSSystemAdapter</strong></a>(<a href="domain.interfaces.html#ISystemMonitor">domain.interfaces.ISystemMonitor</a>)</td></tr>
+
+<tr><td class="decor title-decor" rowspan=2><span class="code">&nbsp;&nbsp;&nbsp;</span></td>
+<td class="decor title-decor" colspan=2><span class="code">Адаптер&nbsp;для&nbsp;получения&nbsp;активного&nbsp;окна,&nbsp;URL&nbsp;вкладки&nbsp;и&nbsp;времени&nbsp;простоя&nbsp;в&nbsp;macOS.<br>&nbsp;</span></td></tr>
+<tr><td>&nbsp;</td>
+<td class="singlecolumn"><dl><dt>Method resolution order:</dt>
+<dd><a href="infrastructure.macos_adapter.html#MacOSSystemAdapter">MacOSSystemAdapter</a></dd>
+<dd><a href="domain.interfaces.html#ISystemMonitor">domain.interfaces.ISystemMonitor</a></dd>
+<dd><a href="abc.html#ABC">abc.ABC</a></dd>
+<dd><a href="builtins.html#object">builtins.object</a></dd>
+</dl>
+<hr>
+Methods defined here:<br>
+<dl><dt><a name="MacOSSystemAdapter-get_current_snapshot"><strong>get_current_snapshot</strong></a>(self) -&gt; domain.models.ActivitySnapshot</dt><dd><span class="code">Собрать&nbsp;текущий&nbsp;снимок&nbsp;активности&nbsp;через&nbsp;нативные&nbsp;API&nbsp;macOS.</span></dd></dl>
+
+<hr>
+Data and other attributes defined here:<br>
+<dl><dt><strong>__abstractmethods__</strong> = frozenset()</dl>
+
+<hr>
+Data descriptors inherited from <a href="domain.interfaces.html#ISystemMonitor">domain.interfaces.ISystemMonitor</a>:<br>
+<dl><dt><strong>__dict__</strong></dt>
+<dd><span class="code">dictionary&nbsp;for&nbsp;instance&nbsp;variables</span></dd>
+</dl>
+<dl><dt><strong>__weakref__</strong></dt>
+<dd><span class="code">list&nbsp;of&nbsp;weak&nbsp;references&nbsp;to&nbsp;the&nbsp;object</span></dd>
+</dl>
+</td></tr></table></td></tr></table><p>
+<table class="section">
+<tr class="decor data-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Data</strong></td></tr>
+
+<tr><td class="decor data-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><strong>APPLESCRIPT_TIMEOUT_SEC</strong> = 1.5<br>
+<strong>BROWSER_URL_SCRIPTS</strong> = {'com.apple.Safari': 'tell application "Safari" to get URL of current tab of front window', 'com.brave.Browser': 'tell application "Brave Browser" to get URL of active tab of front window', 'com.google.Chrome': 'tell application "Google Chrome" to get URL of active tab of front window', 'company.thebrowser.Browser': 'tell application "Arc" to get URL of active tab of front window'}<br>
+<strong>Dict</strong> = typing.Dict<br>
+<strong>Optional</strong> = typing.Optional<br>
+<strong>Tuple</strong> = typing.Tuple<br>
+<strong>UNKNOWN_BUNDLE_ID</strong> = 'unknown'<br>
+<strong>__annotations__</strong> = {'BROWSER_URL_SCRIPTS': typing.Dict[str, str]}<br>
+<strong>logger</strong> = &lt;Logger infrastructure.macos_adapter (WARNING)&gt;</td></tr></table>
+</body></html>

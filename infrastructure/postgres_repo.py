@@ -23,6 +23,7 @@ class DatabaseConfig:
     password: str
 
     def to_conninfo(self) -> str:
+        """Сформировать строку подключения к PostgreSQL."""
         return (
             f"host={self.host} port={self.port} dbname={self.dbname} "
             f"user={self.user} password={self.password}"

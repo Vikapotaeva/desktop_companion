@@ -42,4 +42,5 @@ class DailySummary:
 
     @property
     def total_active_seconds(self) -> int:
+        """Вернуть суммарное время активности в секундах."""
         return sum(self.seconds_by_category.values())

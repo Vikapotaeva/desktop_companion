@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Python: module domain.interfaces</title>
+</head><body>
+
+<table class="heading">
+<tr class="heading-text decor">
+<td class="title">&nbsp;<br><strong class="title"><a href="domain.html" class="white">domain</a>.interfaces</strong></td>
+<td class="extra"><a href=".">index</a><br><a href="file:/Users/yarabaevaangelina/project/desktop_companion/domain/interfaces.py">/Users/yarabaevaangelina/project/desktop_companion/domain/interfaces.py</a></td></tr></table>
+    <p></p>
+<p>
+<table class="section">
+<tr class="decor index-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Classes</strong></td></tr>
+
+<tr><td class="decor index-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><dl>
+<dt class="heading-text"><a href="abc.html#ABC">abc.ABC</a>(<a href="builtins.html#object">builtins.object</a>)
+</dt><dd>
+<dl>
+<dt class="heading-text"><a href="domain.interfaces.html#IActivityRepository">IActivityRepository</a>
+</dt><dt class="heading-text"><a href="domain.interfaces.html#IMoodObserver">IMoodObserver</a>
+</dt><dt class="heading-text"><a href="domain.interfaces.html#ISystemMonitor">ISystemMonitor</a>
+</dt></dl>
+</dd>
+</dl>
+ <p>
+<table class="section">
+<tr class="decor title-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><a name="IActivityRepository">class <strong>IActivityRepository</strong></a>(<a href="abc.html#ABC">abc.ABC</a>)</td></tr>
+
+<tr><td class="decor title-decor" rowspan=2><span class="code">&nbsp;&nbsp;&nbsp;</span></td>
+<td class="decor title-decor" colspan=2><span class="code">Контракт&nbsp;хранилища&nbsp;правил&nbsp;и&nbsp;логов&nbsp;активности&nbsp;(паттерн&nbsp;Репозиторий).<br>&nbsp;</span></td></tr>
+<tr><td>&nbsp;</td>
+<td class="singlecolumn"><dl><dt>Method resolution order:</dt>
+<dd><a href="domain.interfaces.html#IActivityRepository">IActivityRepository</a></dd>
+<dd><a href="abc.html#ABC">abc.ABC</a></dd>
+<dd><a href="builtins.html#object">builtins.object</a></dd>
+</dl>
+<hr>
+Methods defined here:<br>
+<dl><dt><a name="IActivityRepository-close"><strong>close</strong></a>(self) -&gt; None</dt><dd><span class="code">Освободить&nbsp;ресурсы&nbsp;подключения&nbsp;к&nbsp;хранилищу.</span></dd></dl>
+
+<dl><dt><a name="IActivityRepository-end_session"><strong>end_session</strong></a>(self) -&gt; None</dt><dd><span class="code">Завершить&nbsp;текущую&nbsp;сессию&nbsp;на&nbsp;последнем&nbsp;записанном&nbsp;снимке.</span></dd></dl>
+
+<dl><dt><a name="IActivityRepository-get_daily_summary"><strong>get_daily_summary</strong></a>(self, target_date: datetime.date) -&gt; domain.models.DailySummary</dt><dd><span class="code">Получить&nbsp;агрегированную&nbsp;статистику&nbsp;за&nbsp;указанную&nbsp;дату.</span></dd></dl>
+
+<dl><dt><a name="IActivityRepository-initialize_schema"><strong>initialize_schema</strong></a>(self) -&gt; None</dt><dd><span class="code">Создать&nbsp;структуру&nbsp;таблиц&nbsp;при&nbsp;старте,&nbsp;если&nbsp;она&nbsp;отсутствует.</span></dd></dl>
+
+<dl><dt><a name="IActivityRepository-load_rules"><strong>load_rules</strong></a>(self) -&gt; Dict[str, domain.models.AppCategory]</dt><dd><span class="code">Загрузить&nbsp;словарь&nbsp;правил&nbsp;{bundle_id&nbsp;или&nbsp;domain:&nbsp;AppCategory}.</span></dd></dl>
+
+<dl><dt><a name="IActivityRepository-record_activity"><strong>record_activity</strong></a>(
+    self,
+    snapshot: domain.models.ActivitySnapshot,
+    category: domain.models.AppCategory,
+    is_idle: bool
+) -&gt; None</dt><dd><span class="code">Зафиксировать&nbsp;или&nbsp;продлить&nbsp;текущую&nbsp;сессию&nbsp;активности.</span></dd></dl>
+
+<hr>
+Data descriptors defined here:<br>
+<dl><dt><strong>__dict__</strong></dt>
+<dd><span class="code">dictionary&nbsp;for&nbsp;instance&nbsp;variables</span></dd>
+</dl>
+<dl><dt><strong>__weakref__</strong></dt>
+<dd><span class="code">list&nbsp;of&nbsp;weak&nbsp;references&nbsp;to&nbsp;the&nbsp;object</span></dd>
+</dl>
+<hr>
+Data and other attributes defined here:<br>
+<dl><dt><strong>__abstractmethods__</strong> = frozenset({'close', 'end_session', 'get_daily_summary', 'initialize_schema', 'load_rules', 'record_activity'})</dl>
+
+</td></tr></table> <p>
+<table class="section">
+<tr class="decor title-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><a name="IMoodObserver">class <strong>IMoodObserver</strong></a>(<a href="abc.html#ABC">abc.ABC</a>)</td></tr>
+
+<tr><td class="decor title-decor" rowspan=2><span class="code">&nbsp;&nbsp;&nbsp;</span></td>
+<td class="decor title-decor" colspan=2><span class="code">Контракт&nbsp;подписчика&nbsp;на&nbsp;изменение&nbsp;эмоции&nbsp;персонажа&nbsp;(паттерн&nbsp;Наблюдатель).<br>&nbsp;</span></td></tr>
+<tr><td>&nbsp;</td>
+<td class="singlecolumn"><dl><dt>Method resolution order:</dt>
+<dd><a href="domain.interfaces.html#IMoodObserver">IMoodObserver</a></dd>
+<dd><a href="abc.html#ABC">abc.ABC</a></dd>
+<dd><a href="builtins.html#object">builtins.object</a></dd>
+</dl>
+<hr>
+Methods defined here:<br>
+<dl><dt><a name="IMoodObserver-on_mood_changed"><strong>on_mood_changed</strong></a>(self, new_mood: domain.models.CompanionMood) -&gt; None</dt><dd><span class="code">Реакция&nbsp;на&nbsp;переход&nbsp;персонажа&nbsp;в&nbsp;новое&nbsp;эмоциональное&nbsp;состояние.</span></dd></dl>
+
+<hr>
+Data descriptors defined here:<br>
+<dl><dt><strong>__dict__</strong></dt>
+<dd><span class="code">dictionary&nbsp;for&nbsp;instance&nbsp;variables</span></dd>
+</dl>
+<dl><dt><strong>__weakref__</strong></dt>
+<dd><span class="code">list&nbsp;of&nbsp;weak&nbsp;references&nbsp;to&nbsp;the&nbsp;object</span></dd>
+</dl>
+<hr>
+Data and other attributes defined here:<br>
+<dl><dt><strong>__abstractmethods__</strong> = frozenset({'on_mood_changed'})</dl>
+
+</td></tr></table> <p>
+<table class="section">
+<tr class="decor title-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><a name="ISystemMonitor">class <strong>ISystemMonitor</strong></a>(<a href="abc.html#ABC">abc.ABC</a>)</td></tr>
+
+<tr><td class="decor title-decor" rowspan=2><span class="code">&nbsp;&nbsp;&nbsp;</span></td>
+<td class="decor title-decor" colspan=2><span class="code">Контракт&nbsp;для&nbsp;получения&nbsp;данных&nbsp;об&nbsp;активном&nbsp;окне&nbsp;и&nbsp;бездействии&nbsp;ОС.<br>&nbsp;</span></td></tr>
+<tr><td>&nbsp;</td>
+<td class="singlecolumn"><dl><dt>Method resolution order:</dt>
+<dd><a href="domain.interfaces.html#ISystemMonitor">ISystemMonitor</a></dd>
+<dd><a href="abc.html#ABC">abc.ABC</a></dd>
+<dd><a href="builtins.html#object">builtins.object</a></dd>
+</dl>
+<hr>
+Methods defined here:<br>
+<dl><dt><a name="ISystemMonitor-get_current_snapshot"><strong>get_current_snapshot</strong></a>(self) -&gt; domain.models.ActivitySnapshot</dt><dd><span class="code">Собрать&nbsp;текущий&nbsp;снимок&nbsp;активности&nbsp;пользователя.</span></dd></dl>
+
+<hr>
+Data descriptors defined here:<br>
+<dl><dt><strong>__dict__</strong></dt>
+<dd><span class="code">dictionary&nbsp;for&nbsp;instance&nbsp;variables</span></dd>
+</dl>
+<dl><dt><strong>__weakref__</strong></dt>
+<dd><span class="code">list&nbsp;of&nbsp;weak&nbsp;references&nbsp;to&nbsp;the&nbsp;object</span></dd>
+</dl>
+<hr>
+Data and other attributes defined here:<br>
+<dl><dt><strong>__abstractmethods__</strong> = frozenset({'get_current_snapshot'})</dl>
+
+</td></tr></table></td></tr></table><p>
+<table class="section">
+<tr class="decor data-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Data</strong></td></tr>
+
+<tr><td class="decor data-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><strong>Dict</strong> = typing.Dict</td></tr></table>
+</body></html>

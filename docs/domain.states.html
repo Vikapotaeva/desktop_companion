@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Python: module domain.states</title>
+</head><body>
+
+<table class="heading">
+<tr class="heading-text decor">
+<td class="title">&nbsp;<br><strong class="title"><a href="domain.html" class="white">domain</a>.states</strong></td>
+<td class="extra"><a href=".">index</a><br><a href="file:/Users/yarabaevaangelina/project/desktop_companion/domain/states.py">/Users/yarabaevaangelina/project/desktop_companion/domain/states.py</a></td></tr></table>
+    <p></p>
+<p>
+<table class="section">
+<tr class="decor index-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Classes</strong></td></tr>
+
+<tr><td class="decor index-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><dl>
+<dt class="heading-text"><a href="abc.html#ABC">abc.ABC</a>(<a href="builtins.html#object">builtins.object</a>)
+</dt><dd>
+<dl>
+<dt class="heading-text"><a href="domain.states.html#ICompanionState">ICompanionState</a>
+</dt><dd>
+<dl>
+<dt class="heading-text"><a href="domain.states.html#DistractedState">DistractedState</a>
+</dt><dt class="heading-text"><a href="domain.states.html#NeutralState">NeutralState</a>
+</dt><dt class="heading-text"><a href="domain.states.html#ProductiveState">ProductiveState</a>
+</dt><dt class="heading-text"><a href="domain.states.html#SleepingState">SleepingState</a>
+</dt></dl>
+</dd>
+</dl>
+</dd>
+<dt class="heading-text"><a href="builtins.html#object">builtins.object</a>
+</dt><dd>
+<dl>
+<dt class="heading-text"><a href="domain.states.html#CompanionContext">CompanionContext</a>
+</dt></dl>
+</dd>
+</dl>
+ <p>
+<table class="section">
+<tr class="decor title-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><a name="CompanionContext">class <strong>CompanionContext</strong></a>(<a href="builtins.html#object">builtins.object</a>)</td></tr>
+
+<tr><td class="decor title-decor" rowspan=2><span class="code">&nbsp;&nbsp;&nbsp;</span></td>
+<td class="decor title-decor" colspan=2><span class="code"><a href="#CompanionContext">CompanionContext</a>(initial_state:&nbsp;domain.states.<a href="#ICompanionState">ICompanionState</a>&nbsp;|&nbsp;None&nbsp;=&nbsp;None)&nbsp;-&amp;gt;&nbsp;None<br>
+&nbsp;<br>
+Контекст&nbsp;машины&nbsp;состояний&nbsp;и&nbsp;Издатель&nbsp;(Subject)&nbsp;для&nbsp;паттерна&nbsp;Наблюдатель.<br>&nbsp;</span></td></tr>
+<tr><td>&nbsp;</td>
+<td class="singlecolumn">Methods defined here:<br>
+<dl><dt><a name="CompanionContext-__init__"><strong>__init__</strong></a>(self, initial_state: domain.states.ICompanionState | None = None) -&gt; None</dt><dd><span class="code">Initialize&nbsp;self.&nbsp;&nbsp;See&nbsp;help(type(self))&nbsp;for&nbsp;accurate&nbsp;signature.</span></dd></dl>
+
+<dl><dt><a name="CompanionContext-attach"><strong>attach</strong></a>(self, observer: domain.interfaces.IMoodObserver) -&gt; None</dt><dd><span class="code">Подписать&nbsp;наблюдателя&nbsp;на&nbsp;смену&nbsp;настроения.</span></dd></dl>
+
+<dl><dt><a name="CompanionContext-detach"><strong>detach</strong></a>(self, observer: domain.interfaces.IMoodObserver) -&gt; None</dt><dd><span class="code">Удалить&nbsp;подписчика.</span></dd></dl>
+
+<dl><dt><a name="CompanionContext-process_tick"><strong>process_tick</strong></a>(
+    self,
+    snapshot: domain.models.ActivitySnapshot,
+    category: domain.models.AppCategory,
+    elapsed_sec: float
+) -&gt; None</dt><dd><span class="code">Делегирование&nbsp;обработки&nbsp;тика&nbsp;текущему&nbsp;объекту&nbsp;состояния.</span></dd></dl>
+
+<dl><dt><a name="CompanionContext-transition_to"><strong>transition_to</strong></a>(self, new_state: domain.states.ICompanionState) -&gt; None</dt><dd><span class="code">Смена&nbsp;состояния&nbsp;с&nbsp;автоматическим&nbsp;оповещением&nbsp;подписчиков.</span></dd></dl>
+
+<hr>
+Readonly properties defined here:<br>
+<dl><dt><strong>current_mood</strong></dt>
+<dd><span class="code">Вернуть&nbsp;текущее&nbsp;настроение&nbsp;персонажа.</span></dd>
+</dl>
+<hr>
+Data descriptors defined here:<br>
+<dl><dt><strong>__dict__</strong></dt>
+<dd><span class="code">dictionary&nbsp;for&nbsp;instance&nbsp;variables</span></dd>
+</dl>
+<dl><dt><strong>__weakref__</strong></dt>
+<dd><span class="code">list&nbsp;of&nbsp;weak&nbsp;references&nbsp;to&nbsp;the&nbsp;object</span></dd>
+</dl>
+</td></tr></table> <p>
+<table class="section">
+<tr class="decor title-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><a name="DistractedState">class <strong>DistractedState</strong></a>(<a href="domain.states.html#ICompanionState">ICompanionState</a>)</td></tr>
+
+<tr><td class="decor title-decor" rowspan=2><span class="code">&nbsp;&nbsp;&nbsp;</span></td>
+<td class="decor title-decor" colspan=2><span class="code">Состояние&nbsp;отвлечения:&nbsp;пользователь&nbsp;засиделся&nbsp;в&nbsp;соцсетях/играх.<br>&nbsp;</span></td></tr>
+<tr><td>&nbsp;</td>
+<td class="singlecolumn"><dl><dt>Method resolution order:</dt>
+<dd><a href="domain.states.html#DistractedState">DistractedState</a></dd>
+<dd><a href="domain.states.html#ICompanionState">ICompanionState</a></dd>
+<dd><a href="abc.html#ABC">abc.ABC</a></dd>
+<dd><a href="builtins.html#object">builtins.object</a></dd>
+</dl>
+<hr>
+Methods defined here:<br>
+<dl><dt><a name="DistractedState-handle_activity"><strong>handle_activity</strong></a>(
+    self,
+    context: domain.states.CompanionContext,
+    snapshot: domain.models.ActivitySnapshot,
+    category: domain.models.AppCategory,
+    elapsed_sec: float
+) -&gt; None</dt><dd><span class="code">Проверить&nbsp;условия&nbsp;выхода&nbsp;из&nbsp;состояния&nbsp;грусти.</span></dd></dl>
+
+<hr>
+Readonly properties defined here:<br>
+<dl><dt><strong>mood</strong></dt>
+<dd><span class="code">Грустное&nbsp;настроение.</span></dd>
+</dl>
+<hr>
+Data and other attributes defined here:<br>
+<dl><dt><strong>__abstractmethods__</strong> = frozenset()</dl>
+
+<hr>
+Data descriptors inherited from <a href="domain.states.html#ICompanionState">ICompanionState</a>:<br>
+<dl><dt><strong>__dict__</strong></dt>
+<dd><span class="code">dictionary&nbsp;for&nbsp;instance&nbsp;variables</span></dd>
+</dl>
+<dl><dt><strong>__weakref__</strong></dt>
+<dd><span class="code">list&nbsp;of&nbsp;weak&nbsp;references&nbsp;to&nbsp;the&nbsp;object</span></dd>
+</dl>
+</td></tr></table> <p>
+<table class="section">
+<tr class="decor title-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><a name="ICompanionState">class <strong>ICompanionState</strong></a>(<a href="abc.html#ABC">abc.ABC</a>)</td></tr>
+
+<tr><td class="decor title-decor" rowspan=2><span class="code">&nbsp;&nbsp;&nbsp;</span></td>
+<td class="decor title-decor" colspan=2><span class="code">Абстрактное&nbsp;состояние&nbsp;персонажа&nbsp;(паттерн&nbsp;State).<br>&nbsp;</span></td></tr>
+<tr><td>&nbsp;</td>
+<td class="singlecolumn"><dl><dt>Method resolution order:</dt>
+<dd><a href="domain.states.html#ICompanionState">ICompanionState</a></dd>
+<dd><a href="abc.html#ABC">abc.ABC</a></dd>
+<dd><a href="builtins.html#object">builtins.object</a></dd>
+</dl>
+<hr>
+Methods defined here:<br>
+<dl><dt><a name="ICompanionState-handle_activity"><strong>handle_activity</strong></a>(
+    self,
+    context: 'CompanionContext',
+    snapshot: domain.models.ActivitySnapshot,
+    category: domain.models.AppCategory,
+    elapsed_sec: float
+) -&gt; None</dt><dd><span class="code">Обработка&nbsp;нового&nbsp;снимка&nbsp;активности&nbsp;и&nbsp;принятие&nbsp;решения&nbsp;о&nbsp;переходе.</span></dd></dl>
+
+<hr>
+Readonly properties defined here:<br>
+<dl><dt><strong>mood</strong></dt>
+<dd><span class="code">Текущая&nbsp;эмоция&nbsp;персонажа&nbsp;для&nbsp;отображения&nbsp;в&nbsp;UI.</span></dd>
+</dl>
+<hr>
+Data descriptors defined here:<br>
+<dl><dt><strong>__dict__</strong></dt>
+<dd><span class="code">dictionary&nbsp;for&nbsp;instance&nbsp;variables</span></dd>
+</dl>
+<dl><dt><strong>__weakref__</strong></dt>
+<dd><span class="code">list&nbsp;of&nbsp;weak&nbsp;references&nbsp;to&nbsp;the&nbsp;object</span></dd>
+</dl>
+<hr>
+Data and other attributes defined here:<br>
+<dl><dt><strong>__abstractmethods__</strong> = frozenset({'handle_activity', 'mood'})</dl>
+
+</td></tr></table> <p>
+<table class="section">
+<tr class="decor title-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><a name="NeutralState">class <strong>NeutralState</strong></a>(<a href="domain.states.html#ICompanionState">ICompanionState</a>)</td></tr>
+
+<tr><td class="decor title-decor" rowspan=2><span class="code">&nbsp;&nbsp;&nbsp;</span></td>
+<td class="decor title-decor" colspan=2><span class="code"><a href="#NeutralState">NeutralState</a>()&nbsp;-&amp;gt;&nbsp;None<br>
+&nbsp;<br>
+Нейтральное&nbsp;состояние&nbsp;(старт&nbsp;работы&nbsp;или&nbsp;нейтральные&nbsp;утилиты).<br>&nbsp;</span></td></tr>
+<tr><td>&nbsp;</td>
+<td class="singlecolumn"><dl><dt>Method resolution order:</dt>
+<dd><a href="domain.states.html#NeutralState">NeutralState</a></dd>
+<dd><a href="domain.states.html#ICompanionState">ICompanionState</a></dd>
+<dd><a href="abc.html#ABC">abc.ABC</a></dd>
+<dd><a href="builtins.html#object">builtins.object</a></dd>
+</dl>
+<hr>
+Methods defined here:<br>
+<dl><dt><a name="NeutralState-__init__"><strong>__init__</strong></a>(self) -&gt; None</dt><dd><span class="code">Initialize&nbsp;self.&nbsp;&nbsp;See&nbsp;help(type(self))&nbsp;for&nbsp;accurate&nbsp;signature.</span></dd></dl>
+
+<dl><dt><a name="NeutralState-handle_activity"><strong>handle_activity</strong></a>(
+    self,
+    context: domain.states.CompanionContext,
+    snapshot: domain.models.ActivitySnapshot,
+    category: domain.models.AppCategory,
+    elapsed_sec: float
+) -&gt; None</dt><dd><span class="code">Обработать&nbsp;активность&nbsp;в&nbsp;нейтральном&nbsp;состоянии.</span></dd></dl>
+
+<hr>
+Readonly properties defined here:<br>
+<dl><dt><strong>mood</strong></dt>
+<dd><span class="code">Нейтральное&nbsp;настроение.</span></dd>
+</dl>
+<hr>
+Data and other attributes defined here:<br>
+<dl><dt><strong>__abstractmethods__</strong> = frozenset()</dl>
+
+<hr>
+Data descriptors inherited from <a href="domain.states.html#ICompanionState">ICompanionState</a>:<br>
+<dl><dt><strong>__dict__</strong></dt>
+<dd><span class="code">dictionary&nbsp;for&nbsp;instance&nbsp;variables</span></dd>
+</dl>
+<dl><dt><strong>__weakref__</strong></dt>
+<dd><span class="code">list&nbsp;of&nbsp;weak&nbsp;references&nbsp;to&nbsp;the&nbsp;object</span></dd>
+</dl>
+</td></tr></table> <p>
+<table class="section">
+<tr class="decor title-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><a name="ProductiveState">class <strong>ProductiveState</strong></a>(<a href="domain.states.html#ICompanionState">ICompanionState</a>)</td></tr>
+
+<tr><td class="decor title-decor" rowspan=2><span class="code">&nbsp;&nbsp;&nbsp;</span></td>
+<td class="decor title-decor" colspan=2><span class="code"><a href="#ProductiveState">ProductiveState</a>()&nbsp;-&amp;gt;&nbsp;None<br>
+&nbsp;<br>
+Состояние&nbsp;фокуса:&nbsp;персонаж&nbsp;радуется&nbsp;успехам&nbsp;пользователя.<br>&nbsp;</span></td></tr>
+<tr><td>&nbsp;</td>
+<td class="singlecolumn"><dl><dt>Method resolution order:</dt>
+<dd><a href="domain.states.html#ProductiveState">ProductiveState</a></dd>
+<dd><a href="domain.states.html#ICompanionState">ICompanionState</a></dd>
+<dd><a href="abc.html#ABC">abc.ABC</a></dd>
+<dd><a href="builtins.html#object">builtins.object</a></dd>
+</dl>
+<hr>
+Methods defined here:<br>
+<dl><dt><a name="ProductiveState-__init__"><strong>__init__</strong></a>(self) -&gt; None</dt><dd><span class="code">Initialize&nbsp;self.&nbsp;&nbsp;See&nbsp;help(type(self))&nbsp;for&nbsp;accurate&nbsp;signature.</span></dd></dl>
+
+<dl><dt><a name="ProductiveState-handle_activity"><strong>handle_activity</strong></a>(
+    self,
+    context: domain.states.CompanionContext,
+    snapshot: domain.models.ActivitySnapshot,
+    category: domain.models.AppCategory,
+    elapsed_sec: float
+) -&gt; None</dt><dd><span class="code">Обработать&nbsp;фокус&nbsp;и&nbsp;накопление&nbsp;отвлечений.</span></dd></dl>
+
+<hr>
+Readonly properties defined here:<br>
+<dl><dt><strong>mood</strong></dt>
+<dd><span class="code">Радостное&nbsp;настроение.</span></dd>
+</dl>
+<hr>
+Data and other attributes defined here:<br>
+<dl><dt><strong>__abstractmethods__</strong> = frozenset()</dl>
+
+<hr>
+Data descriptors inherited from <a href="domain.states.html#ICompanionState">ICompanionState</a>:<br>
+<dl><dt><strong>__dict__</strong></dt>
+<dd><span class="code">dictionary&nbsp;for&nbsp;instance&nbsp;variables</span></dd>
+</dl>
+<dl><dt><strong>__weakref__</strong></dt>
+<dd><span class="code">list&nbsp;of&nbsp;weak&nbsp;references&nbsp;to&nbsp;the&nbsp;object</span></dd>
+</dl>
+</td></tr></table> <p>
+<table class="section">
+<tr class="decor title-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><a name="SleepingState">class <strong>SleepingState</strong></a>(<a href="domain.states.html#ICompanionState">ICompanionState</a>)</td></tr>
+
+<tr><td class="decor title-decor" rowspan=2><span class="code">&nbsp;&nbsp;&nbsp;</span></td>
+<td class="decor title-decor" colspan=2><span class="code">Состояние&nbsp;сна:&nbsp;пользователь&nbsp;отошел&nbsp;от&nbsp;компьютера.<br>&nbsp;</span></td></tr>
+<tr><td>&nbsp;</td>
+<td class="singlecolumn"><dl><dt>Method resolution order:</dt>
+<dd><a href="domain.states.html#SleepingState">SleepingState</a></dd>
+<dd><a href="domain.states.html#ICompanionState">ICompanionState</a></dd>
+<dd><a href="abc.html#ABC">abc.ABC</a></dd>
+<dd><a href="builtins.html#object">builtins.object</a></dd>
+</dl>
+<hr>
+Methods defined here:<br>
+<dl><dt><a name="SleepingState-handle_activity"><strong>handle_activity</strong></a>(
+    self,
+    context: domain.states.CompanionContext,
+    snapshot: domain.models.ActivitySnapshot,
+    category: domain.models.AppCategory,
+    elapsed_sec: float
+) -&gt; None</dt><dd><span class="code">Проверить&nbsp;возобновление&nbsp;активности.</span></dd></dl>
+
+<hr>
+Readonly properties defined here:<br>
+<dl><dt><strong>mood</strong></dt>
+<dd><span class="code">Состояние&nbsp;сна.</span></dd>
+</dl>
+<hr>
+Data and other attributes defined here:<br>
+<dl><dt><strong>__abstractmethods__</strong> = frozenset()</dl>
+
+<hr>
+Data descriptors inherited from <a href="domain.states.html#ICompanionState">ICompanionState</a>:<br>
+<dl><dt><strong>__dict__</strong></dt>
+<dd><span class="code">dictionary&nbsp;for&nbsp;instance&nbsp;variables</span></dd>
+</dl>
+<dl><dt><strong>__weakref__</strong></dt>
+<dd><span class="code">list&nbsp;of&nbsp;weak&nbsp;references&nbsp;to&nbsp;the&nbsp;object</span></dd>
+</dl>
+</td></tr></table></td></tr></table><p>
+<table class="section">
+<tr class="decor data-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Data</strong></td></tr>
+
+<tr><td class="decor data-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><strong>DISTRACTION_GRACE_PERIOD_SEC</strong> = 15<br>
+<strong>IDLE_SLEEP_THRESHOLD_SEC</strong> = 30<br>
+<strong>List</strong> = typing.List</td></tr></table>
+</body></html>
