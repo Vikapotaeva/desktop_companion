@@ -2,10 +2,13 @@ from dataclasses import dataclass
 from datetime import date, datetime, time, timedelta
 from typing import Dict, List, Optional, Tuple
 
-from psycopg_pool import ConnectionPool
+from sqlalchemy import create_engine, func, select
+from sqlalchemy.engine import URL
+from sqlalchemy.orm import sessionmaker
 
 from domain.interfaces import IActivityRepository
 from domain.models import ActivitySnapshot, AppCategory, DailySummary
+from infrastructure.orm_models import ActivityLog, AppRule, Base
 
 DEFAULT_POOL_MIN_SIZE = 1
 DEFAULT_POOL_MAX_SIZE = 4
@@ -22,8 +25,19 @@ class DatabaseConfig:
     user: str
     password: str
 
+    def to_sqlalchemy_url(self) -> URL:
+        """URL подключения для SQLAlchemy."""
+        return URL.create(
+            drivername="postgresql+psycopg",
+            username=self.user,
+            password=self.password or None,
+            host=self.host,
+            port=self.port,
+            database=self.dbname,
+        )
+
     def to_conninfo(self) -> str:
-        """Сформировать строку подключения к PostgreSQL."""
+        """Строка подключения в формате libpq."""
         return (
             f"host={self.host} port={self.port} dbname={self.dbname} "
             f"user={self.user} password={self.password}"
@@ -31,60 +45,29 @@ class DatabaseConfig:
 
 
 class PostgresActivityRepository(IActivityRepository):
-    """Реализация хранилища активности на базе PostgreSQL (psycopg3)."""
+    """Реализация хранилища активности на базе PostgreSQL через SQLAlchemy ORM."""
 
     def __init__(self, config: DatabaseConfig) -> None:
-        self._pool = ConnectionPool(
-            conninfo=config.to_conninfo(),
-            min_size=DEFAULT_POOL_MIN_SIZE,
-            max_size=DEFAULT_POOL_MAX_SIZE,
-            open=True,
+        self._engine = create_engine(
+            config.to_sqlalchemy_url(),
+            pool_size=DEFAULT_POOL_MIN_SIZE,
+            max_overflow=DEFAULT_POOL_MAX_SIZE - DEFAULT_POOL_MIN_SIZE,
+            pool_pre_ping=True,
         )
+        self._session_factory = sessionmaker(bind=self._engine)
         self._active_session_id: Optional[int] = None
-        self._last_session_key: Optional[Tuple[str, Optional[str], bool]] = None
+        self._last_session_key: Optional[Tuple[str,
+                                               Optional[str], bool]] = None
 
     def initialize_schema(self) -> None:
-        """Создание таблиц и индексов при первом запуске."""
-        ddl_query = """
-        CREATE TABLE IF NOT EXISTS app_rules (
-            id SERIAL PRIMARY KEY,
-            pattern VARCHAR(255) NOT NULL UNIQUE,
-            match_type VARCHAR(20) NOT NULL CHECK (match_type IN ('bundle_id', 'domain')),
-            category VARCHAR(20) NOT NULL CHECK (category IN ('productive', 'distracting', 'neutral'))
-        );
-
-        CREATE TABLE IF NOT EXISTS activity_logs (
-            id BIGSERIAL PRIMARY KEY,
-            started_at TIMESTAMPTZ NOT NULL,
-            ended_at TIMESTAMPTZ NOT NULL,
-            duration_sec INTEGER GENERATED ALWAYS AS (
-                EXTRACT(EPOCH FROM (ended_at - started_at))::INTEGER
-            ) STORED,
-            bundle_id VARCHAR(255) NOT NULL,
-            app_name VARCHAR(100),
-            domain VARCHAR(255),
-            category VARCHAR(20) NOT NULL DEFAULT 'neutral',
-            is_idle BOOLEAN NOT NULL DEFAULT FALSE
-        );
-
-        CREATE INDEX IF NOT EXISTS idx_activity_logs_started_at
-            ON activity_logs (started_at DESC);
-        """
-        with self._pool.connection() as conn:
-            with conn.cursor() as cur:
-                cur.execute(ddl_query)
-            conn.commit()
+        """Создание таблиц и индексов по ORM-моделям при первом запуске."""
+        Base.metadata.create_all(self._engine)
 
     def load_rules(self) -> Dict[str, AppCategory]:
-        """Загрузка правил категоризации приложений и доменов из БД."""
-        query = "SELECT pattern, category FROM app_rules;"
-        rules: Dict[str, AppCategory] = {}
-        with self._pool.connection() as conn:
-            with conn.cursor() as cur:
-                cur.execute(query)
-                for pattern, category_str in cur.fetchall():
-                    rules[pattern] = AppCategory(category_str)
-        return rules
+        """Загрузка правил категоризации приложений и доменов через ORM."""
+        with self._session_factory() as session:
+            rules_orm = session.scalars(select(AppRule)).all()
+            return {rule.pattern: AppCategory(rule.category) for rule in rules_orm}
 
     def record_activity(
         self,
@@ -92,7 +75,7 @@ class PostgresActivityRepository(IActivityRepository):
         category: AppCategory,
         is_idle: bool,
     ) -> None:
-        """Паттерн «обновление текущей сессии» без раздувания таблицы тиками."""
+        """Обновление текущей сессии."""
         current_key = (snapshot.bundle_id, snapshot.domain, is_idle)
 
         if self._active_session_id is not None and current_key == self._last_session_key:
@@ -114,17 +97,19 @@ class PostgresActivityRepository(IActivityRepository):
             seconds_by_category=category_totals,
             top_sources=top_sources,
         )
-    
+
     def close(self) -> None:
         """Корректное закрытие пула соединений при завершении приложения."""
-        self._pool.close()
+        self._engine.dispose()
 
     def _extend_current_session(self, snapshot: ActivitySnapshot) -> None:
-        query = "UPDATE activity_logs SET ended_at = %s WHERE id = %s;"
-        with self._pool.connection() as conn:
-            with conn.cursor() as cur:
-                cur.execute(query, (snapshot.timestamp, self._active_session_id))
-            conn.commit()
+        with self._session_factory() as session:
+            log_entry = session.get(ActivityLog, self._active_session_id)
+            if log_entry is None:
+                self._active_session_id = None
+                return
+            log_entry.ended_at = snapshot.timestamp
+            session.commit()
 
     def _start_new_session(
         self,
@@ -133,69 +118,82 @@ class PostgresActivityRepository(IActivityRepository):
         is_idle: bool,
         session_key: Tuple[str, Optional[str], bool],
     ) -> None:
-        query = """
-        INSERT INTO activity_logs (
-            started_at, ended_at, bundle_id, app_name, domain, category, is_idle
+        log_entry = ActivityLog(
+            started_at=snapshot.timestamp,
+            ended_at=snapshot.timestamp,
+            bundle_id=snapshot.bundle_id,
+            app_name=snapshot.app_name,
+            domain=snapshot.domain,
+            category=category.value,
+            is_idle=is_idle,
         )
-        VALUES (%s, %s, %s, %s, %s, %s, %s)
-        RETURNING id;
-        """
-        params = (
-            snapshot.timestamp,
-            snapshot.timestamp,
-            snapshot.bundle_id,
-            snapshot.app_name,
-            snapshot.domain,
-            category.value,
-            is_idle,
-        )
-        with self._pool.connection() as conn:
-            with conn.cursor() as cur:
-                cur.execute(query, params)
-                row = cur.fetchone()
-                self._active_session_id = row[0] if row else None
-            conn.commit()
+        with self._session_factory() as session:
+            session.add(log_entry)
+            session.flush()
+            new_id = log_entry.id
+            session.commit()
+        self._active_session_id = new_id
         self._last_session_key = session_key
 
     @staticmethod
     def _day_bounds(target_date: date) -> Tuple[datetime, datetime]:
         """Границы календарного дня в локальном часовом поясе."""
         start = datetime.combine(target_date, time.min).astimezone()
-        end = datetime.combine(target_date + timedelta(days=1), time.min).astimezone()
+        end = datetime.combine(
+            target_date + timedelta(days=1), time.min).astimezone()
         return start, end
+
+    @staticmethod
+    def _total_seconds_expr(start: datetime, end: datetime):
+        """ORM-выражение суммарной длительности пересечения сессий с днём."""
+        overlap = (
+            func.least(ActivityLog.ended_at, end)
+            - func.greatest(ActivityLog.started_at, start)
+        ).self_group()
+        return func.floor(func.sum(func.extract("epoch", overlap)))
 
     def _fetch_category_totals(self, target_date: date) -> Dict[AppCategory, int]:
         start, end = self._day_bounds(target_date)
-        query = """
-        SELECT category, FLOOR(SUM(EXTRACT(EPOCH FROM (
-            LEAST(ended_at, %s) - GREATEST(started_at, %s)
-        ))))
-        FROM activity_logs
-        WHERE started_at < %s AND ended_at > %s AND is_idle = FALSE
-        GROUP BY category;
-        """
+        stmt = (
+            select(ActivityLog.category, self._total_seconds_expr(start, end))
+            .where(
+                ActivityLog.started_at < end,
+                ActivityLog.ended_at > start,
+                ActivityLog.is_idle.is_(False),
+            )
+            .group_by(ActivityLog.category)
+        )
         totals: Dict[AppCategory, int] = {cat: 0 for cat in AppCategory}
-        with self._pool.connection() as conn:
-            with conn.cursor() as cur:
-                cur.execute(query, (end, start, end, start))
-                for category_str, total_sec in cur.fetchall():
+        with self._session_factory() as session:
+            for category_str, total_sec in session.execute(stmt).all():
+                if total_sec is not None:
                     totals[AppCategory(category_str)] = int(total_sec)
         return totals
 
     def _fetch_top_sources(self, target_date: date) -> List[Tuple[str, int]]:
         start, end = self._day_bounds(target_date)
-        query = """
-        SELECT COALESCE(domain, app_name, bundle_id) AS source,
-               FLOOR(SUM(EXTRACT(EPOCH FROM (
-                   LEAST(ended_at, %s) - GREATEST(started_at, %s)
-               )))) AS total_sec
-        FROM activity_logs
-        WHERE started_at < %s AND ended_at > %s AND is_idle = FALSE
-        GROUP BY source
-        ORDER BY total_sec DESC
-        LIMIT %s;
-        """
-        with self._pool.connection() as conn:
-            with conn.cursor() as cur:
-                cur.execute(query, (end, start, end, start, TOP_APPS_LIMIT))
-                return [(str(row[0]), int(row[1])) for row in cur.fetchall()]
+        source_expr = func.coalesce(
+            ActivityLog.domain,
+            ActivityLog.app_name,
+            ActivityLog.bundle_id,
+        ).label("source")
+        total_sec_expr = self._total_seconds_expr(
+            start, end).label("total_sec")
+
+        stmt = (
+            select(source_expr, total_sec_expr)
+            .where(
+                ActivityLog.started_at < end,
+                ActivityLog.ended_at > start,
+                ActivityLog.is_idle.is_(False),
+            )
+            .group_by(source_expr)
+            .order_by(total_sec_expr.desc())
+            .limit(TOP_APPS_LIMIT)
+        )
+        with self._session_factory() as session:
+            return [
+                (str(source), int(total_sec))
+                for source, total_sec in session.execute(stmt).all()
+                if total_sec is not None
+            ]
